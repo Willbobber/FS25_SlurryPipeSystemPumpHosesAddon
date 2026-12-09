@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<!-- Inputs -->
+		<text name="input_PNHLINK_ROUTE_NEXT" text="Trajet de pompage : suivant" />
+		<text name="input_PNHLINK_ROUTE_PREVIOUS" text="Trajet de pompage : précédent" />
+		<text name="input_PNHLINK_CLEAR" text="Épandeur : dégager le broyeur bouché" />
+		<text name="input_PNHLINK_SCREW" text="Séparateur : serrer la vis" />
+
+		<!-- Couplings -->
+		<text name="pnhLink_removePipesFirst" text="Retirez d'abord les tuyaux des raccords" />
+
+		<!-- Pump route -->
+		<text name="pnhLink_route" text="Trajet de pompage : %s vers %s (%d sur %d)" />
+		<text name="pnhLink_routeNone" text="Trajet de pompage : aucun tuyau raccordé" />
+		<text name="pnhLink_endTank" text="propre cuve" />
+		<text name="pnhLink_endLine" text="tuyau ombilical" />
+		<text name="pnhLink_endCoupling" text="raccord %s" />
+		<text name="pnhLink_whyNoPipe" text="aucun tuyau sur ce raccord" />
+		<text name="pnhLink_whyOwnValve" text="la vanne de cette machine est fermée" />
+		<text name="pnhLink_whyFarValve" text="la vanne à l'autre bout est fermée" />
+		<text name="pnhLink_whyNothing" text="rien à l'autre bout" />
+		<text name="pnhLink_whyEmpty" text="rien à pomper" />
+		<text name="pnhLink_whyFull" text="plus de place à l'autre bout" />
+		<text name="pnhLink_whyThick" text="trop épais - brassez ou ajoutez de l'eau" />
+		<text name="pnhLink_cannotPump" text="La pompe ne peut pas démarrer : %s" />
+
+		<!-- Rows under the pump box -->
+		<text name="pnhLink_panelRoute" text="Trajet de pompage" />
+		<text name="pnhLink_panelNone" text="aucun tuyau raccordé" />
+		<text name="pnhLink_panelFrom" text="De : %s" />
+		<text name="pnhLink_panelTo" text="Vers : %s" />
+		<text name="pnhLink_panelFree" text="place %s" />
+		<text name="pnhLink_panelThick" text="Épaisseur %d %%" />
+		<text name="pnhLink_panelFlow" text="débit %d %%" />
+		<text name="pnhLink_panelReach" text="débit %d %%, portée %d %%" />
+		<text name="pnhLink_panelOutlets" text="Sorties ouvertes" />
+		<text name="pnhLink_panelMacerator" text="Broyeur bouché - sorties ouvertes" />
+
+		<!-- Separator -->
+		<text name="pnhLink_sepIn" text="entrée : %s" />
+		<text name="pnhLink_sepOut" text="sortie : %s" />
+		<text name="pnhLink_sepWrongType" text="rien qu'il puisse séparer" />
+		<text name="pnhLink_sepHeapFull" text="le tas de solides est plein" />
+		<text name="pnhLink_sepHeap" text="%s (solides : %d l)" />
+		<text name="pnhLink_sepInfoHeap" text="Solides séparés" />
+		<text name="pnhLink_sepInfoSource" text="Source" />
+		<text name="pnhLink_sepInfoScrew" text="Serrage de la vis" />
+		<text name="pnhLink_sepScrew" text="Serrage de la vis : %d %%" />
+		<text name="pnhLink_sepCannot" text="Le séparateur ne peut pas fonctionner : %s" />
+
+		<!-- Tank mixer -->
+		<text name="pnhLink_mixerOn" text="Mettre l'agitateur en marche" />
+		<text name="pnhLink_mixerOff" text="Arrêter l'agitateur" />
+
+		<!-- Blockages -->
+		<text name="pnhLink_blockClearOutlet" text="Dégager la sortie bouchée %d" />
+		<text name="pnhLink_blockClearMacerator" text="Dégager le broyeur bouché" />
+		<text name="pnhLink_blockClearing" text="Dégagement du bouchon ... %d %%" />
+		<text name="pnhLink_blockStopFirst" text="Arrêtez d'abord l'épandeur et laissez la pompe s'arrêter" />
+		<text name="pnhLink_boardCrust" text="Croûte" />
+		<text name="pnhLink_boardThickness" text="Épaisseur" />
+		<text name="pnhLink_boardRisk" text="Risque de bouchon" />
+		<text name="pnhLink_boardRiskLow" text="Faible" />
+		<text name="pnhLink_boardRiskMedium" text="Moyen" />
+		<text name="pnhLink_boardRiskHigh" text="Élevé" />
+		<text name="pnhLink_boardPump" text="Pompe" />
+	</texts>
+</l10n>

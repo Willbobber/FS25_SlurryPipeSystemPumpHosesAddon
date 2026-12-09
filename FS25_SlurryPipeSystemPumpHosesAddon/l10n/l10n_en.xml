@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<!-- Inputs -->
+		<text name="input_PNHLINK_ROUTE_NEXT" text="Pump route: next" />
+		<text name="input_PNHLINK_ROUTE_PREVIOUS" text="Pump route: previous" />
+		<text name="input_PNHLINK_CLEAR" text="Applicator: clear blocked macerator" />
+		<text name="input_PNHLINK_SCREW" text="Separator: screw press tighter" />
+
+		<!-- Couplings -->
+		<text name="pnhLink_removePipesFirst" text="Take the pipes off the couplings first" />
+
+		<!-- Pump route -->
+		<text name="pnhLink_route" text="Pump route: %s to %s (%d of %d)" />
+		<text name="pnhLink_routeNone" text="Pump route: no pipe connected" />
+		<text name="pnhLink_endTank" text="own tank" />
+		<text name="pnhLink_endLine" text="umbilical hose" />
+		<text name="pnhLink_endCoupling" text="coupling %s" />
+		<text name="pnhLink_whyNoPipe" text="no pipe on that coupling" />
+		<text name="pnhLink_whyOwnValve" text="valve on this machine is closed" />
+		<text name="pnhLink_whyFarValve" text="valve at the far end is closed" />
+		<text name="pnhLink_whyNothing" text="nothing at the far end" />
+		<text name="pnhLink_whyEmpty" text="nothing to pump" />
+		<text name="pnhLink_whyFull" text="no room at the other end" />
+		<text name="pnhLink_whyThick" text="too thick - mix it or add water" />
+		<text name="pnhLink_cannotPump" text="Pump cannot start: %s" />
+
+		<!-- Rows under the pump box -->
+		<text name="pnhLink_panelRoute" text="Pump route" />
+		<text name="pnhLink_panelNone" text="no pipe connected" />
+		<text name="pnhLink_panelFrom" text="From: %s" />
+		<text name="pnhLink_panelTo" text="To: %s" />
+		<text name="pnhLink_panelFree" text="room %s" />
+		<text name="pnhLink_panelThick" text="Thickness %d %%" />
+		<text name="pnhLink_panelFlow" text="flow %d %%" />
+		<text name="pnhLink_panelReach" text="flow %d %%, reach %d %%" />
+		<text name="pnhLink_panelOutlets" text="Outlets open" />
+		<text name="pnhLink_panelMacerator" text="Macerator blocked - outlets open" />
+
+		<!-- Separator -->
+		<text name="pnhLink_sepIn" text="inlet: %s" />
+		<text name="pnhLink_sepOut" text="outlet: %s" />
+		<text name="pnhLink_sepWrongType" text="nothing it can separate" />
+		<text name="pnhLink_sepHeapFull" text="solids heap is full" />
+		<text name="pnhLink_sepHeap" text="%s (solids: %d l)" />
+		<text name="pnhLink_sepInfoHeap" text="Separated solids" />
+		<text name="pnhLink_sepInfoSource" text="Source" />
+		<text name="pnhLink_sepInfoScrew" text="Screw press" />
+		<text name="pnhLink_sepScrew" text="Screw press: %d %% tight" />
+		<text name="pnhLink_sepCannot" text="Separator cannot run: %s" />
+
+		<!-- Tank mixer -->
+		<text name="pnhLink_mixerOn" text="Turn mixer on" />
+		<text name="pnhLink_mixerOff" text="Turn mixer off" />
+
+		<!-- Blockages -->
+		<text name="pnhLink_blockClearOutlet" text="Clear blocked outlet %d" />
+		<text name="pnhLink_blockClearMacerator" text="Clear blocked macerator" />
+		<text name="pnhLink_blockClearing" text="Clearing blockage ... %d %%" />
+		<text name="pnhLink_blockStopFirst" text="Turn the applicator off and let the pump stop first" />
+		<text name="pnhLink_boardCrust" text="Crust" />
+		<text name="pnhLink_boardThickness" text="Thickness" />
+		<text name="pnhLink_boardRisk" text="Blockage risk" />
+		<text name="pnhLink_boardRiskLow" text="Low" />
+		<text name="pnhLink_boardRiskMedium" text="Medium" />
+		<text name="pnhLink_boardRiskHigh" text="High" />
+		<text name="pnhLink_boardPump" text="Pump" />
+	</texts>
+</l10n>

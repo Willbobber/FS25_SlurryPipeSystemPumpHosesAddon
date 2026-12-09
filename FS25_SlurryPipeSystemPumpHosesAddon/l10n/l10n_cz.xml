@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<!-- Inputs -->
+		<text name="input_PNHLINK_ROUTE_NEXT" text="Trasa čerpání: další" />
+		<text name="input_PNHLINK_ROUTE_PREVIOUS" text="Trasa čerpání: předchozí" />
+		<text name="input_PNHLINK_CLEAR" text="Aplikátor: vyčistit ucpaný macerátor" />
+		<text name="input_PNHLINK_SCREW" text="Separátor: zvýšit přítlak šneku" />
+
+		<!-- Couplings -->
+		<text name="pnhLink_removePipesFirst" text="Nejprve sundejte potrubí ze spojek" />
+
+		<!-- Pump route -->
+		<text name="pnhLink_route" text="Trasa čerpání: %s do %s (%d z %d)" />
+		<text name="pnhLink_routeNone" text="Trasa čerpání: není připojeno žádné potrubí" />
+		<text name="pnhLink_endTank" text="vlastní nádrž" />
+		<text name="pnhLink_endLine" text="tažená hadice" />
+		<text name="pnhLink_endCoupling" text="spojka %s" />
+		<text name="pnhLink_whyNoPipe" text="na této spojce není potrubí" />
+		<text name="pnhLink_whyOwnValve" text="ventil na tomto stroji je zavřený" />
+		<text name="pnhLink_whyFarValve" text="ventil na druhém konci je zavřený" />
+		<text name="pnhLink_whyNothing" text="na druhém konci nic není" />
+		<text name="pnhLink_whyEmpty" text="není co čerpat" />
+		<text name="pnhLink_whyFull" text="na druhém konci není místo" />
+		<text name="pnhLink_whyThick" text="příliš hustá - promíchejte ji nebo přidejte vodu" />
+		<text name="pnhLink_cannotPump" text="Čerpadlo nelze spustit: %s" />
+
+		<!-- Rows under the pump box -->
+		<text name="pnhLink_panelRoute" text="Trasa čerpání" />
+		<text name="pnhLink_panelNone" text="není připojeno žádné potrubí" />
+		<text name="pnhLink_panelFrom" text="Z: %s" />
+		<text name="pnhLink_panelTo" text="Do: %s" />
+		<text name="pnhLink_panelFree" text="místo %s" />
+		<text name="pnhLink_panelThick" text="Hustota %d %%" />
+		<text name="pnhLink_panelFlow" text="průtok %d %%" />
+		<text name="pnhLink_panelReach" text="průtok %d %%, dosah %d %%" />
+		<text name="pnhLink_panelOutlets" text="Otevřené výstupy" />
+		<text name="pnhLink_panelMacerator" text="Macerátor ucpaný - otevřené výstupy" />
+
+		<!-- Separator -->
+		<text name="pnhLink_sepIn" text="přívod: %s" />
+		<text name="pnhLink_sepOut" text="odvod: %s" />
+		<text name="pnhLink_sepWrongType" text="není co separovat" />
+		<text name="pnhLink_sepHeapFull" text="hromada tuhého separátu je plná" />
+		<text name="pnhLink_sepHeap" text="%s (tuhý separát: %d l)" />
+		<text name="pnhLink_sepInfoHeap" text="Tuhý separát" />
+		<text name="pnhLink_sepInfoSource" text="Zdroj" />
+		<text name="pnhLink_sepInfoScrew" text="Přítlak šneku" />
+		<text name="pnhLink_sepScrew" text="Přítlak šneku: %d %%" />
+		<text name="pnhLink_sepCannot" text="Separátor nemůže běžet: %s" />
+
+		<!-- Tank mixer -->
+		<text name="pnhLink_mixerOn" text="Zapnout míchadlo" />
+		<text name="pnhLink_mixerOff" text="Vypnout míchadlo" />
+
+		<!-- Blockages -->
+		<text name="pnhLink_blockClearOutlet" text="Vyčistit ucpaný výstup %d" />
+		<text name="pnhLink_blockClearMacerator" text="Vyčistit ucpaný macerátor" />
+		<text name="pnhLink_blockClearing" text="Odstraňování ucpání ... %d %%" />
+		<text name="pnhLink_blockStopFirst" text="Nejprve vypněte aplikátor a nechte čerpadlo zastavit" />
+		<text name="pnhLink_boardCrust" text="Krusta" />
+		<text name="pnhLink_boardThickness" text="Hustota" />
+		<text name="pnhLink_boardRisk" text="Riziko ucpání" />
+		<text name="pnhLink_boardRiskLow" text="Nízké" />
+		<text name="pnhLink_boardRiskMedium" text="Střední" />
+		<text name="pnhLink_boardRiskHigh" text="Vysoké" />
+		<text name="pnhLink_boardPump" text="Čerpadlo" />
+	</texts>
+</l10n>

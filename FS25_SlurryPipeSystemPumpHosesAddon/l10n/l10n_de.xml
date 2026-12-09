@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<!-- Inputs -->
+		<text name="input_PNHLINK_ROUTE_NEXT" text="Pumpweg: nächster" />
+		<text name="input_PNHLINK_ROUTE_PREVIOUS" text="Pumpweg: vorheriger" />
+		<text name="input_PNHLINK_CLEAR" text="Ausbringgerät: verstopften Zerkleinerer freimachen" />
+		<text name="input_PNHLINK_SCREW" text="Separator: Schnecke stärker spannen" />
+
+		<!-- Couplings -->
+		<text name="pnhLink_removePipesFirst" text="Zuerst die Rohre von den Kupplungen abnehmen" />
+
+		<!-- Pump route -->
+		<text name="pnhLink_route" text="Pumpweg: %s nach %s (%d von %d)" />
+		<text name="pnhLink_routeNone" text="Pumpweg: kein Rohr angeschlossen" />
+		<text name="pnhLink_endTank" text="eigener Tank" />
+		<text name="pnhLink_endLine" text="Verschlauchung" />
+		<text name="pnhLink_endCoupling" text="Kupplung %s" />
+		<text name="pnhLink_whyNoPipe" text="kein Rohr an dieser Kupplung" />
+		<text name="pnhLink_whyOwnValve" text="Ventil an dieser Maschine ist geschlossen" />
+		<text name="pnhLink_whyFarValve" text="Ventil der Gegenseite ist geschlossen" />
+		<text name="pnhLink_whyNothing" text="nichts an der Gegenseite" />
+		<text name="pnhLink_whyEmpty" text="nichts zu pumpen" />
+		<text name="pnhLink_whyFull" text="kein Platz an der Gegenseite" />
+		<text name="pnhLink_whyThick" text="zu dick - rühren oder Wasser hinzufügen" />
+		<text name="pnhLink_cannotPump" text="Pumpe kann nicht starten: %s" />
+
+		<!-- Rows under the pump box -->
+		<text name="pnhLink_panelRoute" text="Pumpweg" />
+		<text name="pnhLink_panelNone" text="kein Rohr angeschlossen" />
+		<text name="pnhLink_panelFrom" text="Von: %s" />
+		<text name="pnhLink_panelTo" text="Nach: %s" />
+		<text name="pnhLink_panelFree" text="Platz %s" />
+		<text name="pnhLink_panelThick" text="Dicke %d %%" />
+		<text name="pnhLink_panelFlow" text="Durchfluss %d %%" />
+		<text name="pnhLink_panelReach" text="Durchfluss %d %%, Reichweite %d %%" />
+		<text name="pnhLink_panelOutlets" text="Auslässe offen" />
+		<text name="pnhLink_panelMacerator" text="Zerkleinerer verstopft - Auslässe offen" />
+
+		<!-- Separator -->
+		<text name="pnhLink_sepIn" text="Zulauf: %s" />
+		<text name="pnhLink_sepOut" text="Rücklauf: %s" />
+		<text name="pnhLink_sepWrongType" text="nichts, was er trennen kann" />
+		<text name="pnhLink_sepHeapFull" text="Feststoffhaufen ist voll" />
+		<text name="pnhLink_sepHeap" text="%s (Feststoffe: %d l)" />
+		<text name="pnhLink_sepInfoHeap" text="Abgetrennte Feststoffe" />
+		<text name="pnhLink_sepInfoSource" text="Quelle" />
+		<text name="pnhLink_sepInfoScrew" text="Schneckenspannung" />
+		<text name="pnhLink_sepScrew" text="Schneckenspannung: %d %%" />
+		<text name="pnhLink_sepCannot" text="Separator kann nicht laufen: %s" />
+
+		<!-- Tank mixer -->
+		<text name="pnhLink_mixerOn" text="Rührwerk einschalten" />
+		<text name="pnhLink_mixerOff" text="Rührwerk ausschalten" />
+
+		<!-- Blockages -->
+		<text name="pnhLink_blockClearOutlet" text="Verstopften Auslass %d freimachen" />
+		<text name="pnhLink_blockClearMacerator" text="Verstopften Zerkleinerer freimachen" />
+		<text name="pnhLink_blockClearing" text="Verstopfung wird beseitigt ... %d %%" />
+		<text name="pnhLink_blockStopFirst" text="Zuerst das Ausbringgerät ausschalten und die Pumpe anhalten lassen" />
+		<text name="pnhLink_boardCrust" text="Kruste" />
+		<text name="pnhLink_boardThickness" text="Dicke" />
+		<text name="pnhLink_boardRisk" text="Verstopfungsrisiko" />
+		<text name="pnhLink_boardRiskLow" text="Niedrig" />
+		<text name="pnhLink_boardRiskMedium" text="Mittel" />
+		<text name="pnhLink_boardRiskHigh" text="Hoch" />
+		<text name="pnhLink_boardPump" text="Pumpe" />
+	</texts>
+</l10n>

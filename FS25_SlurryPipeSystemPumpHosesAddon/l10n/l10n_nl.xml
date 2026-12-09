@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<!-- Inputs -->
+		<text name="input_PNHLINK_ROUTE_NEXT" text="Pomproute: volgende" />
+		<text name="input_PNHLINK_ROUTE_PREVIOUS" text="Pomproute: vorige" />
+		<text name="input_PNHLINK_CLEAR" text="Bemester: verstopte versnijder vrijmaken" />
+		<text name="input_PNHLINK_SCREW" text="Separator: vijzel strakker" />
+
+		<!-- Couplings -->
+		<text name="pnhLink_removePipesFirst" text="Haal eerst de leidingen van de koppelingen" />
+
+		<!-- Pump route -->
+		<text name="pnhLink_route" text="Pomproute: %s naar %s (%d van %d)" />
+		<text name="pnhLink_routeNone" text="Pomproute: geen leiding aangesloten" />
+		<text name="pnhLink_endTank" text="eigen tank" />
+		<text name="pnhLink_endLine" text="sleepslang" />
+		<text name="pnhLink_endCoupling" text="koppeling %s" />
+		<text name="pnhLink_whyNoPipe" text="geen leiding op deze koppeling" />
+		<text name="pnhLink_whyOwnValve" text="klep op deze machine is dicht" />
+		<text name="pnhLink_whyFarValve" text="klep aan de andere kant is dicht" />
+		<text name="pnhLink_whyNothing" text="niets aan de andere kant" />
+		<text name="pnhLink_whyEmpty" text="niets te pompen" />
+		<text name="pnhLink_whyFull" text="geen ruimte aan de andere kant" />
+		<text name="pnhLink_whyThick" text="te dik - mixen of water toevoegen" />
+		<text name="pnhLink_cannotPump" text="Pomp kan niet starten: %s" />
+
+		<!-- Rows under the pump box -->
+		<text name="pnhLink_panelRoute" text="Pomproute" />
+		<text name="pnhLink_panelNone" text="geen leiding aangesloten" />
+		<text name="pnhLink_panelFrom" text="Van: %s" />
+		<text name="pnhLink_panelTo" text="Naar: %s" />
+		<text name="pnhLink_panelFree" text="ruimte %s" />
+		<text name="pnhLink_panelThick" text="Dikte %d %%" />
+		<text name="pnhLink_panelFlow" text="doorstroming %d %%" />
+		<text name="pnhLink_panelReach" text="doorstroming %d %%, bereik %d %%" />
+		<text name="pnhLink_panelOutlets" text="Uitlaten open" />
+		<text name="pnhLink_panelMacerator" text="Versnijder verstopt - uitlaten open" />
+
+		<!-- Separator -->
+		<text name="pnhLink_sepIn" text="aanvoer: %s" />
+		<text name="pnhLink_sepOut" text="afvoer: %s" />
+		<text name="pnhLink_sepWrongType" text="niets dat hij kan scheiden" />
+		<text name="pnhLink_sepHeapFull" text="hoop vaste stof is vol" />
+		<text name="pnhLink_sepHeap" text="%s (vaste stof: %d l)" />
+		<text name="pnhLink_sepInfoHeap" text="Afgescheiden vaste stof" />
+		<text name="pnhLink_sepInfoSource" text="Bron" />
+		<text name="pnhLink_sepInfoScrew" text="Vijzelspanning" />
+		<text name="pnhLink_sepScrew" text="Vijzelspanning: %d %%" />
+		<text name="pnhLink_sepCannot" text="Separator kan niet draaien: %s" />
+
+		<!-- Tank mixer -->
+		<text name="pnhLink_mixerOn" text="Mixer aanzetten" />
+		<text name="pnhLink_mixerOff" text="Mixer uitzetten" />
+
+		<!-- Blockages -->
+		<text name="pnhLink_blockClearOutlet" text="Verstopte uitlaat %d vrijmaken" />
+		<text name="pnhLink_blockClearMacerator" text="Verstopte versnijder vrijmaken" />
+		<text name="pnhLink_blockClearing" text="Verstopping verwijderen ... %d %%" />
+		<text name="pnhLink_blockStopFirst" text="Zet eerst de bemester uit en laat de pomp stoppen" />
+		<text name="pnhLink_boardCrust" text="Korst" />
+		<text name="pnhLink_boardThickness" text="Dikte" />
+		<text name="pnhLink_boardRisk" text="Verstoppingsrisico" />
+		<text name="pnhLink_boardRiskLow" text="Laag" />
+		<text name="pnhLink_boardRiskMedium" text="Gemiddeld" />
+		<text name="pnhLink_boardRiskHigh" text="Hoog" />
+		<text name="pnhLink_boardPump" text="Pomp" />
+	</texts>
+</l10n>

@@ -4,170 +4,36 @@
 	<version>1.0.0.0</version>
 	<title>
 		<en>Pumps N' Hoses addon for Slurry Pipe System</en>
+		<de>Pumps N' Hoses Addon für Gülle-Rohrsystem</de>
+		<fr>Addon Pumps N' Hoses pour Système de Tuyau à Lisier</fr>
+		<it>Addon Pumps N' Hoses per Sistema Tubi Liquame</it>
+		<nl>Pumps N' Hoses-addon voor Mestleidingsysteem</nl>
+		<cz>Doplněk Pumps N' Hoses pro Systém potrubí na kejdu</cz>
 	</title>
 	<description>
 		<en><![CDATA[Makes the Pumps N' Hoses pack and Slurry Pipe System work together.
 
 Needs both the Pumps N' Hoses pack and the Slurry Pipe System mod. Neither of them is changed; this addon only links the two while a savegame is running.]]></en>
+		<de><![CDATA[Lässt das Pumps N' Hoses Pack und das Gülle-Rohrsystem zusammenarbeiten.
+
+Benötigt sowohl das Pumps N' Hoses Pack als auch den Mod Gülle-Rohrsystem. Keines von beiden wird verändert; dieses Addon verbindet die beiden nur, während ein Spielstand läuft.]]></de>
+		<fr><![CDATA[Fait fonctionner ensemble le pack Pumps N' Hoses et le Système de Tuyau à Lisier.
+
+Nécessite le pack Pumps N' Hoses et le mod Système de Tuyau à Lisier. Aucun des deux n'est modifié ; cet addon se contente de les relier pendant qu'une partie est en cours.]]></fr>
+		<it><![CDATA[Fa funzionare insieme il pack Pumps N' Hoses e il Sistema Tubi Liquame.
+
+Richiede sia il pack Pumps N' Hoses sia la mod Sistema Tubi Liquame. Nessuno dei due viene modificato; questo addon li collega soltanto mentre una partita è in corso.]]></it>
+		<nl><![CDATA[Laat het Pumps N' Hoses-pakket en het Mestleidingsysteem samenwerken.
+
+Vereist zowel het Pumps N' Hoses-pakket als de mod Mestleidingsysteem. Geen van beide wordt gewijzigd; deze addon koppelt de twee alleen terwijl een savegame loopt.]]></nl>
+		<cz><![CDATA[Umožňuje spolupráci balíčku Pumps N' Hoses a Systému potrubí na kejdu.
+
+Vyžaduje balíček Pumps N' Hoses i mód Systém potrubí na kejdu. Žádný z nich se nemění; tento doplněk je pouze propojuje během spuštěné hry.]]></cz>
 	</description>
 	<iconFilename>icon_addon.dds</iconFilename>
 	<multiplayer supported="true"/>
 
-	<l10n>
-		<text name="pnhLink_removePipesFirst">
-			<en>Take the pipes off the couplings first</en>
-		</text>
-		<text name="pnhLink_route">
-			<en>Pump route: %s to %s (%d of %d)</en>
-		</text>
-		<text name="pnhLink_routeNone">
-			<en>Pump route: no pipe connected</en>
-		</text>
-		<text name="pnhLink_endTank">
-			<en>own tank</en>
-		</text>
-		<text name="pnhLink_endLine">
-			<en>umbilical hose</en>
-		</text>
-		<text name="pnhLink_endCoupling">
-			<en>coupling %s</en>
-		</text>
-		<text name="pnhLink_whyNoPipe">
-			<en>no pipe on that coupling</en>
-		</text>
-		<text name="pnhLink_whyOwnValve">
-			<en>valve on this machine is closed</en>
-		</text>
-		<text name="pnhLink_whyFarValve">
-			<en>valve at the far end is closed</en>
-		</text>
-		<text name="pnhLink_whyNothing">
-			<en>nothing at the far end</en>
-		</text>
-		<text name="pnhLink_whyEmpty">
-			<en>nothing to pump</en>
-		</text>
-		<text name="pnhLink_whyFull">
-			<en>no room at the other end</en>
-		</text>
-		<text name="input_PNHLINK_ROUTE_NEXT">
-			<en>Pump route: next</en>
-		</text>
-		<text name="input_PNHLINK_ROUTE_PREVIOUS">
-			<en>Pump route: previous</en>
-		</text>
-		<text name="pnhLink_panelRoute">
-			<en>Pump route</en>
-		</text>
-		<text name="pnhLink_panelNone">
-			<en>no pipe connected</en>
-		</text>
-		<text name="pnhLink_panelFrom">
-			<en>From: %s</en>
-		</text>
-		<text name="pnhLink_panelTo">
-			<en>To: %s</en>
-		</text>
-		<text name="pnhLink_panelFree">
-			<en>room %s</en>
-		</text>
-		<text name="pnhLink_whyThick">
-			<en>too thick - mix it or add water</en>
-		</text>
-		<text name="pnhLink_panelThick">
-			<en>Thickness %d %%</en>
-		</text>
-		<text name="pnhLink_panelFlow">
-			<en>flow %d %%</en>
-		</text>
-		<text name="pnhLink_panelReach">
-			<en>flow %d %%, reach %d %%</en>
-		</text>
-		<text name="pnhLink_cannotPump">
-			<en>Pump cannot start: %s</en>
-		</text>
-		<text name="pnhLink_sepIn">
-			<en>inlet: %s</en>
-		</text>
-		<text name="pnhLink_sepOut">
-			<en>outlet: %s</en>
-		</text>
-		<text name="pnhLink_sepWrongType">
-			<en>nothing it can separate</en>
-		</text>
-		<text name="pnhLink_sepHeapFull">
-			<en>solids heap is full</en>
-		</text>
-		<text name="pnhLink_sepHeap">
-			<en>%s (solids: %d l)</en>
-		</text>
-		<text name="pnhLink_sepInfoHeap">
-			<en>Separated solids</en>
-		</text>
-		<text name="pnhLink_sepInfoSource">
-			<en>Source</en>
-		</text>
-		<text name="pnhLink_sepInfoScrew">
-			<en>Screw press</en>
-		</text>
-		<text name="pnhLink_sepScrew">
-			<en>Screw press: %d %% tight</en>
-		</text>
-		<text name="input_PNHLINK_SCREW">
-			<en>Separator: screw press tighter</en>
-		</text>
-		<text name="pnhLink_sepCannot">
-			<en>Separator cannot run: %s</en>
-		</text>
-		<text name="pnhLink_mixerOn">
-			<en>Turn mixer on</en>
-		</text>
-		<text name="pnhLink_mixerOff">
-			<en>Turn mixer off</en>
-		</text>
-		<text name="input_PNHLINK_CLEAR">
-			<en>Applicator: clear blocked macerator</en>
-		</text>
-		<text name="pnhLink_blockClearOutlet">
-			<en>Clear blocked outlet %d</en>
-		</text>
-		<text name="pnhLink_blockClearMacerator">
-			<en>Clear blocked macerator</en>
-		</text>
-		<text name="pnhLink_blockClearing">
-			<en>Clearing blockage ... %d %%</en>
-		</text>
-		<text name="pnhLink_blockStopFirst">
-			<en>Turn the applicator off and let the pump stop first</en>
-		</text>
-		<text name="pnhLink_boardCrust">
-			<en>Crust</en>
-		</text>
-		<text name="pnhLink_boardThickness">
-			<en>Thickness</en>
-		</text>
-		<text name="pnhLink_boardRisk">
-			<en>Blockage risk</en>
-		</text>
-		<text name="pnhLink_boardRiskLow">
-			<en>Low</en>
-		</text>
-		<text name="pnhLink_boardRiskMedium">
-			<en>Medium</en>
-		</text>
-		<text name="pnhLink_boardRiskHigh">
-			<en>High</en>
-		</text>
-		<text name="pnhLink_boardPump">
-			<en>Pump</en>
-		</text>
-		<text name="pnhLink_panelOutlets">
-			<en>Outlets open</en>
-		</text>
-		<text name="pnhLink_panelMacerator">
-			<en>Macerator blocked - outlets open</en>
-		</text>
-	</l10n>
+	<l10n filenamePrefix="l10n/l10n"/>
 
 	<actions>
 		<action name="PNHLINK_ROUTE_NEXT" category="VEHICLE" axisType="HALF"/>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<l10n>
+	<texts>
+		<!-- Inputs -->
+		<text name="input_PNHLINK_ROUTE_NEXT" text="Percorso pompa: successivo" />
+		<text name="input_PNHLINK_ROUTE_PREVIOUS" text="Percorso pompa: precedente" />
+		<text name="input_PNHLINK_CLEAR" text="Applicatore: libera il maceratore intasato" />
+		<text name="input_PNHLINK_SCREW" text="Separatore: stringi la coclea" />
+
+		<!-- Couplings -->
+		<text name="pnhLink_removePipesFirst" text="Togli prima i tubi dai raccordi" />
+
+		<!-- Pump route -->
+		<text name="pnhLink_route" text="Percorso pompa: da %s a %s (%d di %d)" />
+		<text name="pnhLink_routeNone" text="Percorso pompa: nessun tubo collegato" />
+		<text name="pnhLink_endTank" text="serbatoio proprio" />
+		<text name="pnhLink_endLine" text="tubo ombelicale" />
+		<text name="pnhLink_endCoupling" text="raccordo %s" />
+		<text name="pnhLink_whyNoPipe" text="nessun tubo su questo raccordo" />
+		<text name="pnhLink_whyOwnValve" text="la valvola di questa macchina è chiusa" />
+		<text name="pnhLink_whyFarValve" text="la valvola all'altro capo è chiusa" />
+		<text name="pnhLink_whyNothing" text="niente all'altro capo" />
+		<text name="pnhLink_whyEmpty" text="niente da pompare" />
+		<text name="pnhLink_whyFull" text="non c'è spazio all'altro capo" />
+		<text name="pnhLink_whyThick" text="troppo denso - mescola o aggiungi acqua" />
+		<text name="pnhLink_cannotPump" text="La pompa non può partire: %s" />
+
+		<!-- Rows under the pump box -->
+		<text name="pnhLink_panelRoute" text="Percorso pompa" />
+		<text name="pnhLink_panelNone" text="nessun tubo collegato" />
+		<text name="pnhLink_panelFrom" text="Da: %s" />
+		<text name="pnhLink_panelTo" text="A: %s" />
+		<text name="pnhLink_panelFree" text="spazio %s" />
+		<text name="pnhLink_panelThick" text="Densità %d %%" />
+		<text name="pnhLink_panelFlow" text="flusso %d %%" />
+		<text name="pnhLink_panelReach" text="flusso %d %%, portata %d %%" />
+		<text name="pnhLink_panelOutlets" text="Uscite aperte" />
+		<text name="pnhLink_panelMacerator" text="Maceratore intasato - uscite aperte" />
+
+		<!-- Separator -->
+		<text name="pnhLink_sepIn" text="ingresso: %s" />
+		<text name="pnhLink_sepOut" text="uscita: %s" />
+		<text name="pnhLink_sepWrongType" text="niente che possa separare" />
+		<text name="pnhLink_sepHeapFull" text="il cumulo dei solidi è pieno" />
+		<text name="pnhLink_sepHeap" text="%s (solidi: %d l)" />
+		<text name="pnhLink_sepInfoHeap" text="Solidi separati" />
+		<text name="pnhLink_sepInfoSource" text="Fonte" />
+		<text name="pnhLink_sepInfoScrew" text="Serraggio coclea" />
+		<text name="pnhLink_sepScrew" text="Serraggio coclea: %d %%" />
+		<text name="pnhLink_sepCannot" text="Il separatore non può funzionare: %s" />
+
+		<!-- Tank mixer -->
+		<text name="pnhLink_mixerOn" text="Accendi l'agitatore" />
+		<text name="pnhLink_mixerOff" text="Spegni l'agitatore" />
+
+		<!-- Blockages -->
+		<text name="pnhLink_blockClearOutlet" text="Libera l'uscita intasata %d" />
+		<text name="pnhLink_blockClearMacerator" text="Libera il maceratore intasato" />
+		<text name="pnhLink_blockClearing" text="Rimozione dell'intasamento ... %d %%" />
+		<text name="pnhLink_blockStopFirst" text="Spegni prima l'applicatore e lascia fermare la pompa" />
+		<text name="pnhLink_boardCrust" text="Crosta" />
+		<text name="pnhLink_boardThickness" text="Densità" />
+		<text name="pnhLink_boardRisk" text="Rischio intasamento" />
+		<text name="pnhLink_boardRiskLow" text="Basso" />
+		<text name="pnhLink_boardRiskMedium" text="Medio" />
+		<text name="pnhLink_boardRiskHigh" text="Alto" />
+		<text name="pnhLink_boardPump" text="Pompa" />
+	</texts>
+</l10n>
