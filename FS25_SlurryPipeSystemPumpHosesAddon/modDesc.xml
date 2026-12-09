@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<modDesc descVersion="117">
+	<author>Oscar Mods</author>
+	<version>1.0.0.0</version>
+	<title>
+		<en>Pumps N' Hoses addon for Slurry Pipe System</en>
+	</title>
+	<description>
+		<en><![CDATA[Makes the Pumps N' Hoses pack and Slurry Pipe System work together.
+
+Needs both the Pumps N' Hoses pack and the Slurry Pipe System mod. Neither of them is changed; this addon only links the two while a savegame is running.]]></en>
+	</description>
+	<iconFilename>icon_addon.dds</iconFilename>
+	<multiplayer supported="true"/>
+
+	<l10n>
+		<text name="pnhLink_removePipesFirst">
+			<en>Take the pipes off the couplings first</en>
+		</text>
+		<text name="pnhLink_route">
+			<en>Pump route: %s to %s (%d of %d)</en>
+		</text>
+		<text name="pnhLink_routeNone">
+			<en>Pump route: no pipe connected</en>
+		</text>
+		<text name="pnhLink_endTank">
+			<en>own tank</en>
+		</text>
+		<text name="pnhLink_endLine">
+			<en>umbilical hose</en>
+		</text>
+		<text name="pnhLink_endCoupling">
+			<en>coupling %s</en>
+		</text>
+		<text name="pnhLink_whyNoPipe">
+			<en>no pipe on that coupling</en>
+		</text>
+		<text name="pnhLink_whyOwnValve">
+			<en>valve on this machine is closed</en>
+		</text>
+		<text name="pnhLink_whyFarValve">
+			<en>valve at the far end is closed</en>
+		</text>
+		<text name="pnhLink_whyNothing">
+			<en>nothing at the far end</en>
+		</text>
+		<text name="pnhLink_whyEmpty">
+			<en>nothing to pump</en>
+		</text>
+		<text name="pnhLink_whyFull">
+			<en>no room at the other end</en>
+		</text>
+		<text name="input_PNHLINK_ROUTE_NEXT">
+			<en>Pump route: next</en>
+		</text>
+		<text name="input_PNHLINK_ROUTE_PREVIOUS">
+			<en>Pump route: previous</en>
+		</text>
+		<text name="pnhLink_panelRoute">
+			<en>Pump route</en>
+		</text>
+		<text name="pnhLink_panelNone">
+			<en>no pipe connected</en>
+		</text>
+		<text name="pnhLink_panelFrom">
+			<en>From: %s</en>
+		</text>
+		<text name="pnhLink_panelTo">
+			<en>To: %s</en>
+		</text>
+		<text name="pnhLink_panelFree">
+			<en>room %s</en>
+		</text>
+		<text name="pnhLink_whyThick">
+			<en>too thick - mix it or add water</en>
+		</text>
+		<text name="pnhLink_panelThick">
+			<en>Thickness %d %%</en>
+		</text>
+		<text name="pnhLink_panelFlow">
+			<en>flow %d %%</en>
+		</text>
+		<text name="pnhLink_panelReach">
+			<en>flow %d %%, reach %d %%</en>
+		</text>
+		<text name="pnhLink_cannotPump">
+			<en>Pump cannot start: %s</en>
+		</text>
+		<text name="pnhLink_sepIn">
+			<en>inlet: %s</en>
+		</text>
+		<text name="pnhLink_sepOut">
+			<en>outlet: %s</en>
+		</text>
+		<text name="pnhLink_sepWrongType">
+			<en>nothing it can separate</en>
+		</text>
+		<text name="pnhLink_sepHeapFull">
+			<en>solids heap is full</en>
+		</text>
+		<text name="pnhLink_sepHeap">
+			<en>%s (solids: %d l)</en>
+		</text>
+		<text name="pnhLink_sepInfoHeap">
+			<en>Separated solids</en>
+		</text>
+		<text name="pnhLink_sepInfoSource">
+			<en>Source</en>
+		</text>
+		<text name="pnhLink_sepInfoScrew">
+			<en>Screw press</en>
+		</text>
+		<text name="pnhLink_sepScrew">
+			<en>Screw press: %d %% tight</en>
+		</text>
+		<text name="input_PNHLINK_SCREW">
+			<en>Separator: screw press tighter</en>
+		</text>
+		<text name="pnhLink_sepCannot">
+			<en>Separator cannot run: %s</en>
+		</text>
+		<text name="pnhLink_mixerOn">
+			<en>Turn mixer on</en>
+		</text>
+		<text name="pnhLink_mixerOff">
+			<en>Turn mixer off</en>
+		</text>
+		<text name="input_PNHLINK_CLEAR">
+			<en>Applicator: clear blocked macerator</en>
+		</text>
+		<text name="pnhLink_blockClearOutlet">
+			<en>Clear blocked outlet %d</en>
+		</text>
+		<text name="pnhLink_blockClearMacerator">
+			<en>Clear blocked macerator</en>
+		</text>
+		<text name="pnhLink_blockClearing">
+			<en>Clearing blockage ... %d %%</en>
+		</text>
+		<text name="pnhLink_blockStopFirst">
+			<en>Turn the applicator off and let the pump stop first</en>
+		</text>
+		<text name="pnhLink_boardCrust">
+			<en>Crust</en>
+		</text>
+		<text name="pnhLink_boardThickness">
+			<en>Thickness</en>
+		</text>
+		<text name="pnhLink_boardRisk">
+			<en>Blockage risk</en>
+		</text>
+		<text name="pnhLink_boardRiskLow">
+			<en>Low</en>
+		</text>
+		<text name="pnhLink_boardRiskMedium">
+			<en>Medium</en>
+		</text>
+		<text name="pnhLink_boardRiskHigh">
+			<en>High</en>
+		</text>
+		<text name="pnhLink_boardPump">
+			<en>Pump</en>
+		</text>
+		<text name="pnhLink_panelOutlets">
+			<en>Outlets open</en>
+		</text>
+		<text name="pnhLink_panelMacerator">
+			<en>Macerator blocked - outlets open</en>
+		</text>
+	</l10n>
+
+	<actions>
+		<action name="PNHLINK_ROUTE_NEXT" category="VEHICLE" axisType="HALF"/>
+		<action name="PNHLINK_ROUTE_PREVIOUS" category="VEHICLE" axisType="HALF"/>
+		<action name="PNHLINK_CLEAR" category="VEHICLE" axisType="HALF"/>
+		<action name="PNHLINK_SCREW" category="ONFOOT" axisType="HALF"/>
+	</actions>
+
+	<inputBinding>
+		<actionBinding action="PNHLINK_ROUTE_NEXT">
+			<binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_u"/>
+		</actionBinding>
+		<actionBinding action="PNHLINK_ROUTE_PREVIOUS">
+			<binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_k"/>
+		</actionBinding>
+		<actionBinding action="PNHLINK_CLEAR">
+			<binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_l"/>
+		</actionBinding>
+		<actionBinding action="PNHLINK_SCREW">
+			<binding device="KB_MOUSE_DEFAULT" input="KEY_lalt KEY_r"/>
+		</actionBinding>
+	</inputBinding>
+
+	<dependencies>
+		<dependency>FS25_SlurryPipeSystem</dependency>
+	</dependencies>
+
+	<extraSourceFiles>
+		<sourceFile filename="scripts/PnHLink.lua"/>
+		<sourceFile filename="scripts/PnHLinkSetups.lua"/>
+		<sourceFile filename="scripts/PnHLinkWater.lua"/>
+		<sourceFile filename="scripts/PnHLinkWaterTank.lua"/>
+		<sourceFile filename="scripts/PnHLinkSpill.lua"/>
+		<sourceFile filename="scripts/PnHLinkFoldLock.lua"/>
+		<sourceFile filename="scripts/PnHLinkRouteEvent.lua"/>
+		<sourceFile filename="scripts/PnHLinkRoute.lua"/>
+		<sourceFile filename="scripts/PnHLinkPanel.lua"/>
+		<sourceFile filename="scripts/PnHLinkPumpSource.lua"/>
+		<sourceFile filename="scripts/PnHLinkControls.lua"/>
+		<sourceFile filename="scripts/PnHLinkSeparatorEvent.lua"/>
+		<sourceFile filename="scripts/PnHLinkSeparator.lua"/>
+		<sourceFile filename="scripts/PnHLinkMixerEvent.lua"/>
+		<sourceFile filename="scripts/PnHLinkMixer.lua"/>
+		<sourceFile filename="scripts/PnHLinkOneCoupling.lua"/>
+		<sourceFile filename="scripts/PnHLinkBlockageEvent.lua"/>
+		<sourceFile filename="scripts/PnHLinkBlockage.lua"/>
+		<sourceFile filename="scripts/PnHLinkBoard.lua"/>
+		<sourceFile filename="scripts/main.lua"/>
+	</extraSourceFiles>
+</modDesc>

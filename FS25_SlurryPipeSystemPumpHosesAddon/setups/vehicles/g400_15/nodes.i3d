@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="nodes.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+  </Files>
+
+
+  <Materials>
+  </Materials>
+
+
+  <Shapes>
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="phG400" nodeId="6">
+      <TransformGroup name="rearCouplers" nodeId="7">
+        <TransformGroup name="manureConnectorsBackLeft" translation="1.075 1.0418 -2.40625" nodeId="8">
+          <TransformGroup name="phCoupler01" translation="0.195 -0.447085 0.413639" rotation="170 -3.98603e-06 -180" nodeId="9325">
+            <TransformGroup name="phCoupler01Arcs" rotation="180 0 180" nodeId="9326">
+              <TransformGroup name="phCoupler01Arc01" translation="-0.1 8.49494e-15 2.5" nodeId="9327"/>
+              <TransformGroup name="phCoupler01Arc02" translation="1.5 0 2.5" nodeId="9328"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="9329"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="9330">
+              <TransformGroup name="pipe_MM" nodeId="13960"/>
+            </TransformGroup>
+          </TransformGroup>
+          <TransformGroup name="phCoupler02" translation="-0.194488 -0.447085 0.413639" rotation="170 -5.00897e-06 -180" nodeId="9331">
+            <TransformGroup name="phCoupler02Arcs" rotation="180 0 180" nodeId="9332">
+              <TransformGroup name="phCoupler02Arc01" translation="-1.5 0 2.5" nodeId="9333"/>
+              <TransformGroup name="phCoupler02Arc02" translation="0.1 -7.15313e-15 2.5" nodeId="9334"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="9335"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="9336"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="manureConnectorsBackRight" translation="-1.075 1.0418 -2.40625" nodeId="9349">
+          <TransformGroup name="phCoupler03" translation="0.194856 -0.447005 0.413062" rotation="10 -0 -2.00452e-13" nodeId="9516">
+            <TransformGroup name="phCoupler03Arcs" rotation="-10 -0 0" nodeId="9517">
+              <TransformGroup name="phCoupler03Arc01" translation="-0.1 2.44845e-22 2.5" nodeId="9518"/>
+              <TransformGroup name="phCoupler03Arc02" translation="1.5 0 2.5" nodeId="9519"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" rotation="0 180 0" nodeId="9520"/>
+            <TransformGroup name="outNode" nodeId="9521"/>
+          </TransformGroup>
+          <TransformGroup name="phCoupler04" translation="-0.194856 -0.447113 0.413676" rotation="10.018 -0 0" nodeId="9537">
+            <TransformGroup name="phCoupler04Arcs" rotation="-10 -4.88533e-12 0" nodeId="9538">
+              <TransformGroup name="phCoupler04Arc01" translation="-1.5 0 2.5" nodeId="9539"/>
+              <TransformGroup name="phCoupler04Arc02" translation="0.1 0 2.5" nodeId="9540"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" rotation="0 180 0" nodeId="9541"/>
+            <TransformGroup name="outNode" nodeId="9542"/>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="sideCouplers" nodeId="33">
+        <TransformGroup name="platformMount" nodeId="34">
+          <TransformGroup name="phCoupler05" translation="1.34809 0.604522 -2.52238" rotation="-10 -90 0" nodeId="35">
+            <TransformGroup name="phCoupler05Arcs" rotation="180 0 180" nodeId="36">
+              <TransformGroup name="phCoupler05Arc01" translation="-0.1 0 2.5" nodeId="37"/>
+              <TransformGroup name="phCoupler05Arc02" translation="1.5 0 2.5" nodeId="38"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="39"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="40"/>
+          </TransformGroup>
+          <TransformGroup name="phCoupler06" translation="1.3473 0.60466 -2.1235" rotation="-10 -90 0" nodeId="41">
+            <TransformGroup name="phCoupler06Arcs" rotation="180 0 180" nodeId="42">
+              <TransformGroup name="phCoupler06Arc01" translation="-1.5 0 2.5" nodeId="43"/>
+              <TransformGroup name="phCoupler06Arc02" translation="0.1 0 2.5" nodeId="44"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="45"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="46"/>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="platformCouplers" nodeId="47">
+        <TransformGroup name="platform" translation="0 0.995707 -2.6846" nodeId="48">
+          <TransformGroup name="phCoupler07" translation="-0.9835 -0.353195 -1.94855" rotation="5.00896e-06 -4.07111e-13 -5.00896e-06" nodeId="49">
+            <TransformGroup name="phCoupler07Arcs" rotation="180 0 180" nodeId="50">
+              <TransformGroup name="phCoupler07Arc01" translation="-0.1 0 2.5" nodeId="51"/>
+              <TransformGroup name="phCoupler07Arc02" translation="1.5 0 2.5" nodeId="52"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="53"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="54"/>
+          </TransformGroup>
+          <TransformGroup name="phCoupler08" translation="-0.6635 -0.353195 -1.9484" rotation="5.00896e-06 -4.07111e-13 -5.00896e-06" nodeId="55">
+            <TransformGroup name="phCoupler08Arcs" rotation="180 0 180" nodeId="56">
+              <TransformGroup name="phCoupler08Arc01" translation="-1.5 0 2.5" nodeId="57"/>
+              <TransformGroup name="phCoupler08Arc02" translation="0.1 0 2.5" nodeId="58"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="59"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="60"/>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="slurryHeight" nodeId="61">
+        <TransformGroup name="g400_vis" nodeId="62">
+          <TransformGroup name="emptyNode" translation="0 1.47 0" nodeId="63"/>
+          <TransformGroup name="fullNode" translation="0 3.7 0" nodeId="64"/>
+        </TransformGroup>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

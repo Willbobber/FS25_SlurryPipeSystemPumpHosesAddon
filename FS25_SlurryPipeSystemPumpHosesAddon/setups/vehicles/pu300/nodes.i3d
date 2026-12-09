@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="nodes.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+  </Files>
+
+
+  <Materials>
+  </Materials>
+
+
+  <Shapes>
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="phPu300" nodeId="6">
+      <TransformGroup name="couplers" nodeId="7">
+        <TransformGroup name="pu300_vis" nodeId="8">
+          <TransformGroup name="phCoupler01" translation="0.137297 0.908723 -1.25708" rotation="-10 1.02083e-06 5.78944e-06" nodeId="9">
+            <TransformGroup name="phCoupler01Arcs" rotation="180 0 180" nodeId="10">
+              <TransformGroup name="phCoupler01Arc01" translation="-1.5 0 2.5" nodeId="11"/>
+              <TransformGroup name="phCoupler01Arc02" translation="0.1 0 2.5" nodeId="12"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="13"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="14"/>
+          </TransformGroup>
+          <TransformGroup name="phCoupler02" translation="-0.207021 0.892918 -1.2596" rotation="-10 1.02083e-06 5.78944e-06" nodeId="15">
+            <TransformGroup name="phCoupler02Arcs" rotation="180 0 180" nodeId="16">
+              <TransformGroup name="phCoupler02Arc01" translation="-0.1 0 2.5" nodeId="17"/>
+              <TransformGroup name="phCoupler02Arc02" translation="1.5 0 2.5" nodeId="18"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="19"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="20"/>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

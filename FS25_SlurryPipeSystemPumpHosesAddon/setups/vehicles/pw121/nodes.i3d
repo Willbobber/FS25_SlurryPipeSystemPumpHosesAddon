@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="nodes.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+  </Files>
+
+
+  <Materials>
+  </Materials>
+
+
+  <Shapes>
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="phPw121" nodeId="10549">
+      <TransformGroup name="couplers" nodeId="10550">
+        <TransformGroup name="pw121_vis" nodeId="10551">
+          <TransformGroup name="phCoupler01" translation="1.2919 0.699396 1.88953" rotation="-10 -90 0" nodeId="10552">
+            <TransformGroup name="phCoupler01Arcs" rotation="170 0 180" nodeId="10553">
+              <TransformGroup name="phCoupler01Arc01" translation="-1.5 0 2.5" nodeId="10554"/>
+              <TransformGroup name="phCoupler01Arc02" translation="0.1 -8.68229e-16 2.5" nodeId="10555"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="10556"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="10557"/>
+          </TransformGroup>
+          <TransformGroup name="phCoupler02" translation="1.29112 0.699534 1.54934" rotation="-10 -90 0" nodeId="10558">
+            <TransformGroup name="phCoupler02Arcs" rotation="180 0 180" nodeId="10559">
+              <TransformGroup name="phCoupler02Arc01" translation="-0.1 0 2.5" nodeId="10560"/>
+              <TransformGroup name="phCoupler02Arc02" translation="1.5 0 2.5" nodeId="10561"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="10562"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="10563"/>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="platformCouplers" nodeId="10564">
+        <TransformGroup name="platformConfiguration" translation="0 1.05719 -2.04032" nodeId="10565">
+          <TransformGroup name="phCoupler03" translation="-0.9835 -0.394138 -1.91544" rotation="5.00896e-06 -4.07111e-13 -5.00896e-06" nodeId="19043">
+            <TransformGroup name="phCoupler03Arcs" rotation="180 0 180" nodeId="19044">
+              <TransformGroup name="phCoupler03Arc01" translation="-0.1 0 2.5" nodeId="19045"/>
+              <TransformGroup name="phCoupler03Arc02" translation="1.5 0 2.5" nodeId="19046"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="19047"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="19048"/>
+          </TransformGroup>
+          <TransformGroup name="phCoupler04" translation="-0.6635 -0.394138 -1.91767" rotation="5.00896e-06 -4.07111e-13 -5.00896e-06" nodeId="19049">
+            <TransformGroup name="phCoupler04Arcs" rotation="180 0 180" nodeId="19050">
+              <TransformGroup name="phCoupler04Arc01" translation="-1.5 0 2.5" nodeId="19051"/>
+              <TransformGroup name="phCoupler04Arc02" translation="0.1 0 2.5" nodeId="19052"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="19053"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="19054"/>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="outsideControl" nodeId="15381">
+        <TransformGroup name="pw121_vis" nodeId="15382">
+          <TransformGroup name="pumpControl01" translation="0 1 2.95009" nodeId="15383"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="slurryHeight" nodeId="15389">
+        <TransformGroup name="pw121_vis" nodeId="15390">
+          <TransformGroup name="emptyNode" translation="-0.000495459 1.23695 0" nodeId="15391"/>
+          <TransformGroup name="fullNode" translation="0 3.136 0" nodeId="15392"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="pipeHolders" nodeId="15412">
+        <TransformGroup name="pw121_vis" nodeId="15413">
+          <TransformGroup name="pipeHolder" nodeId="15414">
+            <TransformGroup name="phPipeHolder01" translation="1.3238 2.06288 0" nodeId="15415">
+              <TransformGroup name="slurry4m" nodeId="16990">
+                <TransformGroup name="p01" translation="0 0 -1.74429" rotation="0 -0 45" nodeId="16991"/>
+                <TransformGroup name="p02" translation="0 0 -1.41096" rotation="0 -0 45" nodeId="16992"/>
+                <TransformGroup name="p03" translation="0 0 -1.07762" rotation="0 -0 45" nodeId="16993"/>
+                <TransformGroup name="p04" translation="0 0 -0.744292" rotation="0 -0 45" nodeId="16994"/>
+                <TransformGroup name="p05" translation="0 0 -0.410962" rotation="0 -0 45" nodeId="16995"/>
+                <TransformGroup name="p06" translation="0 0 -0.0776217" rotation="0 -0 45" nodeId="16996"/>
+                <TransformGroup name="p07" translation="0 0 0.255708" rotation="0 -0 45" nodeId="16997"/>
+                <TransformGroup name="p08" translation="0 0 0.589038" rotation="0 -0 45" nodeId="16998"/>
+                <TransformGroup name="p09" translation="0 0 0.922378" rotation="0 -0 45" nodeId="16999"/>
+                <TransformGroup name="p10" translation="0 0 1.25571" rotation="0 -0 45" nodeId="17000"/>
+                <TransformGroup name="p11" translation="0 0 1.58904" rotation="0 -0 45" nodeId="17001"/>
+                <TransformGroup name="p12" translation="0 0 1.92238" rotation="0 -0 45" nodeId="17002"/>
+                <TransformGroup name="p13" translation="0 0 2.25571" rotation="0 -0 45" nodeId="17003"/>
+              </TransformGroup>
+              <TransformGroup name="slurry6m" nodeId="18411">
+                <TransformGroup name="p01" translation="0 -0.325968 -2.09579" rotation="-80.3848 -0 0" nodeId="18412"/>
+                <TransformGroup name="p02" translation="0 -0.0369284 -1.91135" rotation="-26.3102 -0 0" nodeId="18413"/>
+                <TransformGroup name="p03" translation="0 0 -1.6866" rotation="-5.57504 -0 0" nodeId="18414"/>
+                <TransformGroup name="p04" translation="0 0 -1.35327" rotation="5.40683 -0 0" nodeId="18415"/>
+                <TransformGroup name="p05" translation="0 0 -1.01993" nodeId="18416"/>
+                <TransformGroup name="p06" translation="0 0 -0.686595" nodeId="18417"/>
+                <TransformGroup name="p07" translation="0 0 -0.353265" nodeId="18418"/>
+                <TransformGroup name="p08" translation="0 0 -0.0199352" nodeId="18419"/>
+                <TransformGroup name="p09" translation="0 0 0.313405" nodeId="18420"/>
+                <TransformGroup name="p10" translation="0 0 0.646735" nodeId="18421"/>
+                <TransformGroup name="p11" translation="0 0 0.980065" nodeId="18422"/>
+                <TransformGroup name="p12" translation="0 0 1.31341" nodeId="18423"/>
+                <TransformGroup name="p13" translation="0 0 1.64673" nodeId="18424"/>
+                <TransformGroup name="p14" translation="0 0 1.98007" nodeId="18425"/>
+                <TransformGroup name="p15" translation="0 0 2.3134" rotation="8.94981 -0 0" nodeId="18426"/>
+                <TransformGroup name="p16" translation="0 -0.0951546 2.59886" rotation="30.503 -0 0" nodeId="18427"/>
+                <TransformGroup name="p17" translation="0 -0.304078 2.72695" rotation="53.4087 -0 0" nodeId="18428"/>
+                <TransformGroup name="p18" translation="0 -0.549978 2.78975" rotation="84.1172 -0 0" nodeId="18429"/>
+                <TransformGroup name="p19" translation="0 -0.881553 2.82392" rotation="96.5975 -0 0" nodeId="18430"/>
+              </TransformGroup>
+            </TransformGroup>
+            <TransformGroup name="phPipeHolder02" translation="1.13436 2.06288 -2.10147" nodeId="18452">
+              <TransformGroup name="slurry4m" nodeId="18453">
+                <TransformGroup name="p01" translation="0 0 -1.74429" rotation="0 -0 45" nodeId="18454"/>
+                <TransformGroup name="p02" translation="0 0 -1.41096" rotation="0 -0 45" nodeId="18455"/>
+                <TransformGroup name="p03" translation="0 0 -1.07762" rotation="0 -0 45" nodeId="18456"/>
+                <TransformGroup name="p04" translation="0 0 -0.744292" rotation="0 -0 45" nodeId="18457"/>
+                <TransformGroup name="p05" translation="0 0 -0.410962" rotation="0 -0 45" nodeId="18458"/>
+                <TransformGroup name="p06" translation="0 0 -0.0776217" rotation="0 -0 45" nodeId="18459"/>
+                <TransformGroup name="p07" translation="0 0 0.255708" rotation="0 -0 45" nodeId="18460"/>
+                <TransformGroup name="p08" translation="0 0 0.589038" rotation="0 -0 45" nodeId="18461"/>
+                <TransformGroup name="p09" translation="0 0 0.922378" rotation="0 -0 45" nodeId="18462"/>
+                <TransformGroup name="p10" translation="0 0 1.25571" rotation="0 -0 45" nodeId="18463"/>
+                <TransformGroup name="p11" translation="0 0 1.58904" rotation="0 -0 45" nodeId="18464"/>
+                <TransformGroup name="p12" translation="0 0 1.92238" rotation="0 -0 45" nodeId="18465"/>
+                <TransformGroup name="p13" translation="0 0 2.25571" rotation="0 -0 45" nodeId="18466"/>
+              </TransformGroup>
+              <TransformGroup name="slurry6m" nodeId="18467">
+                <TransformGroup name="p01" translation="0 -0.325968 -2.09579" rotation="-80.3848 -0 0" nodeId="18468"/>
+                <TransformGroup name="p02" translation="0 -0.0369284 -1.91135" rotation="-26.3102 -0 0" nodeId="18469"/>
+                <TransformGroup name="p03" translation="0 0 -1.6866" rotation="-5.57504 -0 0" nodeId="18470"/>
+                <TransformGroup name="p04" translation="0 0 -1.35327" rotation="5.40683 -0 0" nodeId="18471"/>
+                <TransformGroup name="p05" translation="0 0 -1.01993" nodeId="18472"/>
+                <TransformGroup name="p06" translation="0 0 -0.686595" nodeId="18473"/>
+                <TransformGroup name="p07" translation="0 0 -0.353265" nodeId="18474"/>
+                <TransformGroup name="p08" translation="0 0 -0.0199352" nodeId="18475"/>
+                <TransformGroup name="p09" translation="0 0 0.313405" nodeId="18476"/>
+                <TransformGroup name="p10" translation="0 0 0.646735" nodeId="18477"/>
+                <TransformGroup name="p11" translation="0 0 0.980065" nodeId="18478"/>
+                <TransformGroup name="p12" translation="0 0 1.31341" nodeId="18479"/>
+                <TransformGroup name="p13" translation="0 0 1.64673" nodeId="18480"/>
+                <TransformGroup name="p14" translation="0 0 1.98007" nodeId="18481"/>
+                <TransformGroup name="p15" translation="0 0 2.3134" rotation="8.94981 -0 0" nodeId="18482"/>
+                <TransformGroup name="p16" translation="0 -0.0951546 2.59886" rotation="30.503 -0 0" nodeId="18483"/>
+                <TransformGroup name="p17" translation="0 -0.304078 2.72695" rotation="53.4087 -0 0" nodeId="18484"/>
+                <TransformGroup name="p18" translation="0 -0.549978 2.78975" rotation="84.1172 -0 0" nodeId="18485"/>
+                <TransformGroup name="p19" translation="0 -0.881553 2.82392" rotation="96.5975 -0 0" nodeId="18486"/>
+              </TransformGroup>
+            </TransformGroup>
+            <TransformGroup name="phPipeHolder03" translation="-1.13793 2.06288 -2.10147" nodeId="18523">
+              <TransformGroup name="slurry4m" nodeId="18524">
+                <TransformGroup name="p01" translation="0 0 -1.74429" rotation="0 -0 45" nodeId="18525"/>
+                <TransformGroup name="p02" translation="0 0 -1.41096" rotation="0 -0 45" nodeId="18526"/>
+                <TransformGroup name="p03" translation="0 0 -1.07762" rotation="0 -0 45" nodeId="18527"/>
+                <TransformGroup name="p04" translation="0 0 -0.744292" rotation="0 -0 45" nodeId="18528"/>
+                <TransformGroup name="p05" translation="0 0 -0.410962" rotation="0 -0 45" nodeId="18529"/>
+                <TransformGroup name="p06" translation="0 0 -0.0776217" rotation="0 -0 45" nodeId="18530"/>
+                <TransformGroup name="p07" translation="0 0 0.255708" rotation="0 -0 45" nodeId="18531"/>
+                <TransformGroup name="p08" translation="0 0 0.589038" rotation="0 -0 45" nodeId="18532"/>
+                <TransformGroup name="p09" translation="0 0 0.922378" rotation="0 -0 45" nodeId="18533"/>
+                <TransformGroup name="p10" translation="0 0 1.25571" rotation="0 -0 45" nodeId="18534"/>
+                <TransformGroup name="p11" translation="0 0 1.58904" rotation="0 -0 45" nodeId="18535"/>
+                <TransformGroup name="p12" translation="0 0 1.92238" rotation="0 -0 45" nodeId="18536"/>
+                <TransformGroup name="p13" translation="0 0 2.25571" rotation="0 -0 45" nodeId="18537"/>
+              </TransformGroup>
+              <TransformGroup name="slurry6m" nodeId="18538">
+                <TransformGroup name="p01" translation="0 -0.325968 -2.09579" rotation="-80.3848 -0 0" nodeId="18539"/>
+                <TransformGroup name="p02" translation="0 -0.0369284 -1.91135" rotation="-26.3102 -0 0" nodeId="18540"/>
+                <TransformGroup name="p03" translation="0 0 -1.6866" rotation="-5.57504 -0 0" nodeId="18541"/>
+                <TransformGroup name="p04" translation="0 0 -1.35327" rotation="5.40683 -0 0" nodeId="18542"/>
+                <TransformGroup name="p05" translation="0 0 -1.01993" nodeId="18543"/>
+                <TransformGroup name="p06" translation="0 0 -0.686595" nodeId="18544"/>
+                <TransformGroup name="p07" translation="0 0 -0.353265" nodeId="18545"/>
+                <TransformGroup name="p08" translation="0 0 -0.0199352" nodeId="18546"/>
+                <TransformGroup name="p09" translation="0 0 0.313405" nodeId="18547"/>
+                <TransformGroup name="p10" translation="0 0 0.646735" nodeId="18548"/>
+                <TransformGroup name="p11" translation="0 0 0.980065" nodeId="18549"/>
+                <TransformGroup name="p12" translation="0 0 1.31341" nodeId="18550"/>
+                <TransformGroup name="p13" translation="0 0 1.64673" nodeId="18551"/>
+                <TransformGroup name="p14" translation="0 0 1.98007" nodeId="18552"/>
+                <TransformGroup name="p15" translation="0 0 2.3134" rotation="8.94981 -0 0" nodeId="18553"/>
+                <TransformGroup name="p16" translation="0 -0.0951546 2.59886" rotation="30.503 -0 0" nodeId="18554"/>
+                <TransformGroup name="p17" translation="0 -0.304078 2.72695" rotation="53.4087 -0 0" nodeId="18555"/>
+                <TransformGroup name="p18" translation="0 -0.549978 2.78975" rotation="84.1172 -0 0" nodeId="18556"/>
+                <TransformGroup name="p19" translation="0 -0.881553 2.82392" rotation="96.5975 -0 0" nodeId="18557"/>
+              </TransformGroup>
+            </TransformGroup>
+            <TransformGroup name="phPipeHolder04" translation="-1.32269 2.06288 -2.10147" nodeId="18573">
+              <TransformGroup name="slurry4m" nodeId="18574">
+                <TransformGroup name="p01" translation="0 0 -1.74429" rotation="0 -0 45" nodeId="18575"/>
+                <TransformGroup name="p02" translation="0 0 -1.41096" rotation="0 -0 45" nodeId="18576"/>
+                <TransformGroup name="p03" translation="0 0 -1.07762" rotation="0 -0 45" nodeId="18577"/>
+                <TransformGroup name="p04" translation="0 0 -0.744292" rotation="0 -0 45" nodeId="18578"/>
+                <TransformGroup name="p05" translation="0 0 -0.410962" rotation="0 -0 45" nodeId="18579"/>
+                <TransformGroup name="p06" translation="0 0 -0.0776217" rotation="0 -0 45" nodeId="18580"/>
+                <TransformGroup name="p07" translation="0 0 0.255708" rotation="0 -0 45" nodeId="18581"/>
+                <TransformGroup name="p08" translation="0 0 0.589038" rotation="0 -0 45" nodeId="18582"/>
+                <TransformGroup name="p09" translation="0 0 0.922378" rotation="0 -0 45" nodeId="18583"/>
+                <TransformGroup name="p10" translation="0 0 1.25571" rotation="0 -0 45" nodeId="18584"/>
+                <TransformGroup name="p11" translation="0 0 1.58904" rotation="0 -0 45" nodeId="18585"/>
+                <TransformGroup name="p12" translation="0 0 1.92238" rotation="0 -0 45" nodeId="18586"/>
+                <TransformGroup name="p13" translation="0 0 2.25571" rotation="0 -0 45" nodeId="18587"/>
+              </TransformGroup>
+              <TransformGroup name="slurry6m" nodeId="18588">
+                <TransformGroup name="p01" translation="0 -0.325968 -2.09579" rotation="-80.3848 -0 0" nodeId="18589"/>
+                <TransformGroup name="p02" translation="0 -0.0369284 -1.91135" rotation="-26.3102 -0 0" nodeId="18590"/>
+                <TransformGroup name="p03" translation="0 0 -1.6866" rotation="-5.57504 -0 0" nodeId="18591"/>
+                <TransformGroup name="p04" translation="0 0 -1.35327" rotation="5.40683 -0 0" nodeId="18592"/>
+                <TransformGroup name="p05" translation="0 0 -1.01993" nodeId="18593"/>
+                <TransformGroup name="p06" translation="0 0 -0.686595" nodeId="18594"/>
+                <TransformGroup name="p07" translation="0 0 -0.353265" nodeId="18595"/>
+                <TransformGroup name="p08" translation="0 0 -0.0199352" nodeId="18596"/>
+                <TransformGroup name="p09" translation="0 0 0.313405" nodeId="18597"/>
+                <TransformGroup name="p10" translation="0 0 0.646735" nodeId="18598"/>
+                <TransformGroup name="p11" translation="0 0 0.980065" nodeId="18599"/>
+                <TransformGroup name="p12" translation="0 0 1.31341" nodeId="18600"/>
+                <TransformGroup name="p13" translation="0 0 1.64673" nodeId="18601"/>
+                <TransformGroup name="p14" translation="0 0 1.98007" nodeId="18602"/>
+                <TransformGroup name="p15" translation="0 0 2.3134" rotation="8.94981 -0 0" nodeId="18603"/>
+                <TransformGroup name="p16" translation="0 -0.0951546 2.59886" rotation="30.503 -0 0" nodeId="18604"/>
+                <TransformGroup name="p17" translation="0 -0.304078 2.72695" rotation="53.4087 -0 0" nodeId="18605"/>
+                <TransformGroup name="p18" translation="0 -0.549978 2.78975" rotation="84.1172 -0 0" nodeId="18606"/>
+                <TransformGroup name="p19" translation="0 -0.881553 2.82392" rotation="96.5975 -0 0" nodeId="18607"/>
+              </TransformGroup>
+            </TransformGroup>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

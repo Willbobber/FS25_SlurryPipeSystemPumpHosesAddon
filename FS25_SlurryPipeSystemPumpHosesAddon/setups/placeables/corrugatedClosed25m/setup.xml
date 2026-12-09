@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stallkamp corrugated steel tank, closed, 25 m -->
+<slurryPipeSystem agitator="true" crustGrow="1.0">
+
+	<nodeTree filename="nodes.i3d"/>
+
+	<!-- closed tank: the pack has no slurry surface in it, so an empty node is moved between minY and maxY
+	     to give the couplings a level. No surface shape = no fill arm. Thickness on; the built-in mixer has a switch but nothing to see. -->
+	<slurryStores>
+		<slurryStore id="1" node="phStore01" fillPlaneNode="phSurface" minY="0.255" maxY="4.15" fillType="LIQUIDMANURE" agitator="true" hideWhenEmpty="false"/>
+	</slurryStores>
+
+	<pipeCouplings>
+		<pipeCoupling id="1" mountNodeName="phCoupler01" flowDirection="BOTH" valveType="MANUAL" deployable="false" maxPipeLength="4.0" connector="male" headHeightNodeName="phHead01"/>
+		<pipeCoupling id="2" mountNodeName="phCoupler02" flowDirection="BOTH" valveType="MANUAL" deployable="false" maxPipeLength="4.0" connector="female" headHeightNodeName="phHead02"/>
+	</pipeCouplings>
+
+</slurryPipeSystem>

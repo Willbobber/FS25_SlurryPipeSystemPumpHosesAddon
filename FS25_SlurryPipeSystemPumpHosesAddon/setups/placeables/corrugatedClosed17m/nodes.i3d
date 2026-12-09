@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="nodes.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+  </Files>
+
+
+  <Materials>
+  </Materials>
+
+
+  <Shapes>
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="phCorrugatedClosed17m" nodeId="120">
+      <TransformGroup name="couplers" nodeId="121">
+        <TransformGroup name="manurepitClosed" nodeId="122">
+          <TransformGroup name="phCoupler01" translation="-0.624816 0.310641 10.003" rotation="-180 0 -180" nodeId="123">
+            <TransformGroup name="phCoupler01Arcs" rotation="180 0 180" nodeId="124">
+              <TransformGroup name="phCoupler01Arc01" translation="-1.5 0 2.5" nodeId="125"/>
+              <TransformGroup name="phCoupler01Arc02" translation="1.5 0 2.5" nodeId="126"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="127"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="128"/>
+          </TransformGroup>
+          <TransformGroup name="phCoupler02" translation="5.27057 0.515901 8.04111" rotation="180 -31.4581 180" nodeId="129">
+            <TransformGroup name="phCoupler02Arcs" rotation="180 0 180" nodeId="130">
+              <TransformGroup name="phCoupler02Arc01" translation="-1.5 0 2.5" nodeId="131"/>
+              <TransformGroup name="phCoupler02Arc02" translation="1.5 0 2.5" nodeId="132"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="133"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="134"/>
+          </TransformGroup>
+          <TransformGroup name="phHead01" translation="-0.624816 4.36149 10.003" nodeId="135"/>
+          <TransformGroup name="phHead02" translation="5.27057 4.6452 8.04111" nodeId="136"/>
+          <TransformGroup name="phMixerSwitch" translation="-1.64157 0.0830085 9.4711" nodeId="137"/>
+          <TransformGroup name="phMixerSound" translation="-1.70908 0.208996 9.11029" nodeId="138"/>
+          <TransformGroup name="phStore01" nodeId="139">
+            <TransformGroup name="phSurface" nodeId="140"/>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

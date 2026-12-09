@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<pnhLinks>
+
+	<vehicles>
+		<item match="data/vehicles/schouten/jc450/jc450.xml"     setup="setups/vehicles/jc450/setup.xml" waterUnit="2" waterCoupler="1"/>
+		<item match="data/vehicles/schouten/pw121/pw121.xml"     setup="setups/vehicles/pw121/setup.xml" waterUnit="2" waterCoupler="1"/>
+		<item match="data/vehicles/schouten/g400/g400_15.xml"    setup="setups/vehicles/g400_15/setup.xml" waterUnit="2" waterCoupler="1 5" foldLock="1 2 3 4"/>
+		<item match="data/vehicles/schouten/g400/g400_25.xml"    setup="setups/vehicles/g400_15/setup.xml" waterUnit="2" waterCoupler="1 5" foldLock="1 2 3 4"/>
+		<item match="data/vehicles/schouten/pu100/pu100.xml"     setup="setups/vehicles/pu100/setup.xml"/>
+		<item match="data/vehicles/schouten/pu300/pu300.xml"     setup="setups/vehicles/pu300/setup.xml"/>
+		<item match="data/vehicles/stallkamp/mobileSeparator/mobileSeparator.xml" setup="setups/vehicles/mobileSeparator/setup.xml" separatorIn="1" separatorOut="2" separatorLitersPerHour="60000"/>
+	</vehicles>
+
+	<placeables>
+		<item match="data/placeables/stallkamp/tankFlatSteel/tankOpen13m.xml"         setup="setups/placeables/flatOpen13m/setup.xml" mixer="phMixerSwitch" mixerLevel="phMixerLevel" mixerRate="1.0" mixerSound="phMixerSound"/>
+		<item match="data/placeables/stallkamp/tankFlatSteel/tankOpen19m.xml"         setup="setups/placeables/flatOpen19m/setup.xml" mixer="phMixerSwitch" mixerLevel="phMixerLevel" mixerRate="1.0" mixerSound="phMixerSound"/>
+		<item match="data/placeables/stallkamp/tankFlatSteel/tankOpen25m.xml"         setup="setups/placeables/flatOpen25m/setup.xml" mixer="phMixerSwitch" mixerLevel="phMixerLevel" mixerRate="1.0" mixerSound="phMixerSound"/>
+		<item match="data/placeables/stallkamp/tankFlatSteel/tankClosed13m.xml"       setup="setups/placeables/flatClosed13m/setup.xml"/>
+		<item match="data/placeables/stallkamp/tankFlatSteel/tankClosed19m.xml"       setup="setups/placeables/flatClosed19m/setup.xml"/>
+		<item match="data/placeables/stallkamp/tankFlatSteel/tankClosed25m.xml"       setup="setups/placeables/flatClosed25m/setup.xml"/>
+		<item match="data/placeables/stallkamp/tankCorrugatedSteel/tankOpen17m.xml"   setup="setups/placeables/corrugatedOpen17m/setup.xml" mixer="phMixerSwitch" mixerLevel="phMixerLevel" mixerRate="1.0" mixerSound="phMixerSound"/>
+		<item match="data/placeables/stallkamp/tankCorrugatedSteel/tankOpen25m.xml"   setup="setups/placeables/corrugatedOpen25m/setup.xml" mixer="phMixerSwitch" mixerLevel="phMixerLevel" mixerRate="1.0" mixerSound="phMixerSound"/>
+		<item match="data/placeables/stallkamp/tankCorrugatedSteel/tankOpen32m.xml"   setup="setups/placeables/corrugatedOpen32m/setup.xml" mixer="phMixerSwitch" mixerLevel="phMixerLevel" mixerRate="1.0" mixerSound="phMixerSound"/>
+		<item match="data/placeables/stallkamp/tankCorrugatedSteel/tankClosed17m.xml" setup="setups/placeables/corrugatedClosed17m/setup.xml" mixer="phMixerSwitch" mixerRate="1.0" mixerSound="phMixerSound"/>
+		<item match="data/placeables/stallkamp/tankCorrugatedSteel/tankClosed25m.xml" setup="setups/placeables/corrugatedClosed25m/setup.xml" mixer="phMixerSwitch" mixerRate="1.0" mixerSound="phMixerSound"/>
+		<item match="data/placeables/stallkamp/tankCorrugatedSteel/tankClosed32m.xml" setup="setups/placeables/corrugatedClosed32m/setup.xml" mixer="phMixerSwitch" mixerRate="1.0" mixerSound="phMixerSound"/>
+		<item match="data/placeables/stallkamp/fermenters/fermenter20m.xml" setup="setups/placeables/fermenter20m/setup.xml" putIn="LIQUIDMANURE" takeOut="DIGESTATE"/>
+		<item match="data/placeables/stallkamp/fermenters/fermenter26m.xml" setup="setups/placeables/fermenter26m/setup.xml" putIn="LIQUIDMANURE" takeOut="DIGESTATE"/>
+		<item match="data/placeables/stallkamp/fermenters/fermenter30m.xml" setup="setups/placeables/fermenter30m/setup.xml" putIn="LIQUIDMANURE" takeOut="DIGESTATE"/>
+	</placeables>
+
+	<applicators>
+		<item match="data/vehicles/schouten/sp12260/sp12260.xml" setup="setups/vehicles/sp12260/nodes.i3d" maceratorClear="cab" maceratorFeeds="1 2 3, 3 4 5"/>
+		<item match="data/vehicles/schouten/spc1230/spc1230.xml" setup="setups/vehicles/spc1230/nodes.i3d" maceratorClear="cab" maceratorFeeds="1 2 3, 3 4 5"/>
+		<item match="data/vehicles/schouten/sp8040/sp8040.xml" setup="setups/vehicles/sp8040/nodes.i3d" maceratorClear="cab"/>
+		<item match="data/vehicles/schouten/bs900/bs900.xml" setup="setups/vehicles/bs900/nodes.i3d" maceratorClear="cab"/>
+	</applicators>
+
+</pnhLinks>

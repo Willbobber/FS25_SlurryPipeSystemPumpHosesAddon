@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="nodes.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+  </Files>
+
+
+  <Materials>
+  </Materials>
+
+
+  <Shapes>
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="phJc450" nodeId="6">
+      <TransformGroup name="couplers" nodeId="7">
+        <TransformGroup name="jc450_vis" nodeId="8">
+          <TransformGroup name="phCoupler01" translation="1.21644 0.589166 1.59839" rotation="-10 -90 0" nodeId="9">
+            <TransformGroup name="phCoupler01Arcs" rotation="10 -0 0" nodeId="10">
+              <TransformGroup name="phCoupler01Arc01" translation="-1.5 0 -2.5" nodeId="11"/>
+              <TransformGroup name="phCoupler01Arc02" translation="1.5 0 -2.5" nodeId="12"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="13"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="14"/>
+          </TransformGroup>
+          <TransformGroup name="phCoupler02" translation="-0.860249 0.640264 -5.36134" rotation="0 2.36783e-05 0" nodeId="1244">
+            <TransformGroup name="phCoupler02Arcs" nodeId="1245">
+              <TransformGroup name="phCoupler02Arc01" translation="-1.5 0 -2.5" nodeId="1246"/>
+              <TransformGroup name="phCoupler02Arc02" translation="0.75 0 -2.5" nodeId="1247"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="1248"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="1249"/>
+          </TransformGroup>
+          <TransformGroup name="phCoupler03" translation="0.860003 0.640001 -5.61627" rotation="5.00896e-06 2.36783e-05 -5.00896e-06" nodeId="1265">
+            <TransformGroup name="phCoupler03Arcs" nodeId="1266">
+              <TransformGroup name="phCoupler03Arc01" translation="-0.75 0 -2.5" nodeId="1267"/>
+              <TransformGroup name="phCoupler03Arc02" translation="1.5 0 -2.5" nodeId="1268"/>
+            </TransformGroup>
+            <TransformGroup name="inNode" nodeId="1269"/>
+            <TransformGroup name="outNode" rotation="0 180 0" nodeId="1270"/>
+          </TransformGroup>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="slurryHeight" nodeId="15">
+        <TransformGroup name="jc450_vis" nodeId="16">
+          <TransformGroup name="emptyNode" translation="0 0.225 0" nodeId="17"/>
+          <TransformGroup name="fullNode" translation="0 2.93859 0" nodeId="1378"/>
+        </TransformGroup>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

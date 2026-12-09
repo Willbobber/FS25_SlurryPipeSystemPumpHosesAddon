@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stallkamp fermenter 26 m: one coupling. Slurry is pushed in through it, digestate is drawn out of it
+     (which liquid goes which way is set in links.xml). -->
+<slurryPipeSystem agitator="false">
+
+	<nodeTree filename="nodes.i3d"/>
+
+	<pipeCouplings>
+		<pipeCoupling id="1" mountNodeName="phCoupler01" flowDirection="BOTH" valveType="MANUAL" deployable="false" maxPipeLength="4.0" connector="female"/>
+	</pipeCouplings>
+
+</slurryPipeSystem>

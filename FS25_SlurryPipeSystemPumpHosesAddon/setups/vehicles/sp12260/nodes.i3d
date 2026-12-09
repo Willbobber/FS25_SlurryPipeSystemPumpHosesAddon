@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="nodes.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+  </Files>
+
+
+  <Materials>
+  </Materials>
+
+
+  <Shapes>
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="phSp12260" nodeId="1438">
+      <TransformGroup name="blockageNodes" nodeId="1439">
+        <TransformGroup name="leftArm2" translation="4.03252 0.769994 -0.0827503" rotation="-0 90 0" nodeId="1440">
+          <TransformGroup name="phOutlet01" translation="1.42075 -0.27 0.798066" rotation="-0 -90 0" nodeId="1441"/>
+        </TransformGroup>
+        <TransformGroup name="leftArm1" translation="0.887751 0.648 -0.0035" rotation="-0 90 0" nodeId="1442">
+          <TransformGroup name="phMacerator01" translation="1.5 -0.148 2.06469" rotation="-0 -90 0" nodeId="1443"/>
+          <TransformGroup name="phOutlet02" translation="1.5 -0.148 1.73754" rotation="-0 -90 0" nodeId="1444"/>
+        </TransformGroup>
+        <TransformGroup name="sp12260_vis" translation="0 1.7264 -0.519062" nodeId="1445">
+          <TransformGroup name="phOutlet03" translation="0 -1.2264 -0.980938" nodeId="1446"/>
+        </TransformGroup>
+        <TransformGroup name="rightArm1" translation="-0.887751 0.648 -0.0035" rotation="-0 -90 0" nodeId="1447">
+          <TransformGroup name="phMacerator02" translation="-1.5 -0.148 2.06525" rotation="180 -1.00179e-05 180" nodeId="1448"/>
+          <TransformGroup name="phOutlet04" translation="-1.5 -0.148 1.73825" rotation="-0 90 0" nodeId="1449"/>
+        </TransformGroup>
+        <TransformGroup name="rightArm2" translation="-4.033 0.769994 -0.0827503" rotation="-0 -90 0" nodeId="1450">
+          <TransformGroup name="phOutlet05" translation="-1.421 -0.269994 0.798066" nodeId="1451"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="workAreas" nodeId="1452">
+        <TransformGroup name="workArea01" nodeId="1453">
+          <TransformGroup name="workAreaStart" translation="6 0 -0.266722" nodeId="1454"/>
+          <TransformGroup name="workAreaWidth" translation="4 0 -0.266722" nodeId="1455"/>
+          <TransformGroup name="workAreaHeight" translation="6 0 -0.688342" nodeId="1456"/>
+        </TransformGroup>
+        <TransformGroup name="workArea02" nodeId="1457">
+          <TransformGroup name="workAreaStart" translation="4 0 -0.266722" nodeId="1458"/>
+          <TransformGroup name="workAreaWidth" translation="1 0 -0.266722" nodeId="1459"/>
+          <TransformGroup name="workAreaHeight" translation="4 0 -0.688" nodeId="1460"/>
+        </TransformGroup>
+        <TransformGroup name="workArea03" nodeId="1461">
+          <TransformGroup name="workAreaStart" translation="1 0 -0.266722" nodeId="1462"/>
+          <TransformGroup name="workAreaWidth" translation="-1 0 -0.266722" nodeId="1463"/>
+          <TransformGroup name="workAreaHeight" translation="1 0 -0.688" nodeId="1464"/>
+        </TransformGroup>
+        <TransformGroup name="workArea04" nodeId="1465">
+          <TransformGroup name="workAreaStart" translation="-1 0 -0.266722" nodeId="1466"/>
+          <TransformGroup name="workAreaWidth" translation="-4 0 -0.266722" nodeId="1467"/>
+          <TransformGroup name="workAreaHeight" translation="-1 0 -0.688" nodeId="1468"/>
+        </TransformGroup>
+        <TransformGroup name="workArea05" nodeId="1469">
+          <TransformGroup name="workAreaStart" translation="-4 0 -0.266722" nodeId="1470"/>
+          <TransformGroup name="workAreaWidth" translation="-6 0 -0.266722" nodeId="1471"/>
+          <TransformGroup name="workAreaHeight" translation="-4 0 -0.688" nodeId="1472"/>
+        </TransformGroup>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>
