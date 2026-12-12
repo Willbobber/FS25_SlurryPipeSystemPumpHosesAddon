@@ -41,8 +41,6 @@ local function readGroup(xmlFile, groupKey, target, readWater)
 				item.maceratorFeeds = xmlFile:getString(key .. "#maceratorFeeds")
 
 				-- one coupling for two liquids: what may be pushed in and what is drawn out
-				item.putIn = xmlFile:getString(key .. "#putIn")
-				item.takeOut = xmlFile:getString(key .. "#takeOut")
 
 				-- a separator: which coupling takes slurry in and which sends the liquid out
 				item.separatorIn = xmlFile:getInt(key .. "#separatorIn")

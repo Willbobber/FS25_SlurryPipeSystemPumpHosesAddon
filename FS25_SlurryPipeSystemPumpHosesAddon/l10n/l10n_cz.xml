@@ -23,6 +23,8 @@
 		<text name="pnhLink_whyEmpty" text="není co čerpat" />
 		<text name="pnhLink_whyFull" text="na druhém konci není místo" />
 		<text name="pnhLink_whyThick" text="příliš hustá - promíchejte ji nebo přidejte vodu" />
+		<text name="pnhLink_whyInOnly" text="tato spojka kapalinu pouze přijímá" />
+		<text name="pnhLink_whyOutOnly" text="tato spojka kapalinu pouze vydává" />
 		<text name="pnhLink_cannotPump" text="Čerpadlo nelze spustit: %s" />
 
 		<!-- Rows under the pump box -->
@@ -65,5 +67,11 @@
 		<text name="pnhLink_boardRiskMedium" text="Střední" />
 		<text name="pnhLink_boardRiskHigh" text="Vysoké" />
 		<text name="pnhLink_boardPump" text="Čerpadlo" />
+		<!-- Stand pipe -->
+		<text name="pnhLink_standPipeSlurryIn" text="Stojan: vstup kejdy" />
+		<text name="pnhLink_standPipeSlurryInFunction" text="Vstup kejdy bioplynové stanice. Postavte jej vedle fermentoru a kejdu čerpejte do jeho spojky." />
+		<text name="pnhLink_standPipeDigestateOut" text="Stojan: výstup digestátu" />
+		<text name="pnhLink_standPipeDigestateOutFunction" text="Výstup digestátu bioplynové stanice. Postavte jej vedle fermentoru a digestát čerpejte z jeho spojky." />
+		<text name="pnhLink_standPipeNoFermenter" text="Žádný fermentor v dosahu potrubí" />
 	</texts>
 </l10n>

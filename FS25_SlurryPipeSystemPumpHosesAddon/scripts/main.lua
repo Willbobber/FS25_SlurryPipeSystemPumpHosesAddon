@@ -46,9 +46,9 @@ function PnHLinkMain:loadMap()
 	PnHLinkControls.install(managerClass)
 	PnHLinkSeparator.install(managerClass)
 	PnHLinkMixer.install(managerClass)
-	PnHLinkOneCoupling.install(managerClass)
 	PnHLinkBlockage.install(managerClass)
 	PnHLinkBoard.install()
+	PnHLinkStandPipe.install()
 
 	if addConsoleCommand ~= nil and not PnHLinkMain.hasConsole then
 		addConsoleCommand("pnhLinkNotes", "Switches the test notes of the Pumps N' Hoses addon on or off", "consoleNotes", PnHLink)
@@ -66,6 +66,7 @@ function PnHLinkMain:update(dt)
 		PnHLinkRoute.update(dt)
 		PnHLinkMixer.update(dt)
 		PnHLinkBlockage.update(dt)
+		PnHLinkStandPipe.update(dt)
 	end
 end
 
@@ -83,6 +84,7 @@ function PnHLinkMain:deleteMap()
 	PnHLinkSeparator.reset()
 	PnHLinkMixer.reset()
 	PnHLinkBlockage.reset()
+	PnHLinkStandPipe.reset()
 	PnHLink.unwrapAll()
 	PnHLink.active = false
 end

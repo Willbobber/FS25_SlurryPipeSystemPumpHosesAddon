@@ -670,7 +670,19 @@ function PnHLinkSeparator.reset()
 end
 
 function PnHLinkSeparator.buildFlowSession(previous, self, vehicle, ...)
+	-- A pass-through pump (the pipe mod's PTO slurry pump, its tower mixer) has no tank either, but the pipe mod
+	-- moves the liquid straight from one coupling to the other for it and never asks it for a tank: let it start.
+	local passThrough = false
 	if vehicle ~= nil and vehicle.getFillUnitFillType == nil then
+		if type(self.isVehicleConduit) == "function" and self:isVehicleConduit(vehicle) then
+			passThrough = true
+		elseif type(self.getVehicleEntry) == "function" then
+			local entry = self:getVehicleEntry(vehicle)
+			passThrough = entry ~= nil and entry.pumpMixer == true
+		end
+	end
+
+	if vehicle ~= nil and vehicle.getFillUnitFillType == nil and not passThrough then
 		PnHLink.noteChange("separator", vehicle, "%s: has no tank, the pipe mod's own tanker flow is not started for it", PnHLink.nameOf(vehicle))
 		return nil
 	end

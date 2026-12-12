@@ -23,6 +23,8 @@
 		<text name="pnhLink_whyEmpty" text="nichts zu pumpen" />
 		<text name="pnhLink_whyFull" text="kein Platz an der Gegenseite" />
 		<text name="pnhLink_whyThick" text="zu dick - rühren oder Wasser hinzufügen" />
+		<text name="pnhLink_whyInOnly" text="dieser Anschluss nimmt nur Flüssigkeit auf" />
+		<text name="pnhLink_whyOutOnly" text="dieser Anschluss gibt nur Flüssigkeit ab" />
 		<text name="pnhLink_cannotPump" text="Pumpe kann nicht starten: %s" />
 
 		<!-- Rows under the pump box -->
@@ -65,5 +67,11 @@
 		<text name="pnhLink_boardRiskMedium" text="Mittel" />
 		<text name="pnhLink_boardRiskHigh" text="Hoch" />
 		<text name="pnhLink_boardPump" text="Pumpe" />
+		<!-- Stand pipe -->
+		<text name="pnhLink_standPipeSlurryIn" text="Standrohr: Gülle-Einlass" />
+		<text name="pnhLink_standPipeSlurryInFunction" text="Gülle-Einlass einer Biogasanlage. Neben einem Fermenter aufstellen und Gülle in die Kupplung pumpen." />
+		<text name="pnhLink_standPipeDigestateOut" text="Standrohr: Gärrest-Auslass" />
+		<text name="pnhLink_standPipeDigestateOutFunction" text="Gärrest-Auslass einer Biogasanlage. Neben einem Fermenter aufstellen und den Gärrest über die Kupplung abpumpen." />
+		<text name="pnhLink_standPipeNoFermenter" text="Kein Fermenter in Reichweite des Rohrs" />
 	</texts>
 </l10n>

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="standPipe.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14"/>
+  </Asset>
+
+  <Files>
+    <File fileId="25" filename="$data/maps/textures/shared/concreteGeneric_diffuse.dds"/>
+    <File fileId="26" filename="$data/maps/textures/shared/concreteGeneric_normal.dds"/>
+    <File fileId="27" filename="$data/maps/textures/shared/concreteGeneric_specular.dds"/>
+    <File fileId="22" filename="$data/placeables/rudolfHormann/shared/grate_diffuse.dds"/>
+    <File fileId="23" filename="$data/placeables/rudolfHormann/shared/grate_normal.dds"/>
+    <File fileId="24" filename="$data/placeables/rudolfHormann/shared/grate_specular.dds"/>
+    <File fileId="28" filename="$data/shaders/buildingShader.xml"/>
+    <File fileId="4" filename="$data/shaders/vehicleShader.xml"/>
+    <File fileId="2" filename="$data/shared/default_normal.dds"/>
+    <File fileId="6" filename="$data/shared/detailLibrary/flat_normal.png"/>
+    <File fileId="13" filename="$data/shared/detailLibrary/metallic/scratched_diffuse.png"/>
+    <File fileId="12" filename="$data/shared/detailLibrary/metallic/scratched_specular.png"/>
+    <File fileId="7" filename="$data/shared/detailLibrary/metallic/silverScratched_diffuse.png"/>
+    <File fileId="5" filename="$data/shared/detailLibrary/metallic/silverScratched_specular.png"/>
+    <File fileId="19" filename="$data/shared/detailLibrary/metallic/zincGalvanized_diffuse.png"/>
+    <File fileId="18" filename="$data/shared/detailLibrary/metallic/zincGalvanized_normal.png"/>
+    <File fileId="17" filename="$data/shared/detailLibrary/metallic/zincGalvanized_specular.png"/>
+    <File fileId="21" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticPainted_diffuse.png"/>
+    <File fileId="20" filename="$data/shared/detailLibrary/nonMetallic/plastic/plasticPainted_specular.png"/>
+    <File fileId="16" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubberBlack_diffuse.png"/>
+    <File fileId="15" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubber_normal.png"/>
+    <File fileId="14" filename="$data/shared/detailLibrary/nonMetallic/rubber/rubber_specular.png"/>
+    <File fileId="1" filename="$data/shared/white_diffuse.dds"/>
+    <File fileId="29" filename="standPipeBase_vmask.dds"/>
+    <File fileId="3" filename="standPipe_vmask.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="blackPlastic_mat" materialId="5" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="20"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="21"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.528 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+      <CustomParameter name="colorScale" value="0.006 0.006 0.006"/>
+    </Material>
+    <Material name="blackPlastic_mat" materialId="6" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="20"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="21"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.612999 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+      <CustomParameter name="colorScale" value="0.006 0.006 0.006"/>
+    </Material>
+    <Material name="brassScratched_mat" materialId="7" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="12"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="13"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.739998 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+      <CustomParameter name="colorScale" value="0.9647 0.7913 0.3095"/>
+    </Material>
+    <Material name="brassScratched_mat" materialId="8" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="12"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="13"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.763998 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+      <CustomParameter name="colorScale" value="0.9647 0.7913 0.3095"/>
+    </Material>
+    <Material name="concrete_mat" materialId="9" customShaderId="28">
+      <Texture fileId="25"/>
+      <Normalmap fileId="26"/>
+      <Glossmap fileId="27"/>
+      <Custommap name="mMaskMap" fileId="29"/>
+      <CustomParameter name="dirtMossMix" value="1 0.5"/>
+    </Material>
+    <Material name="grate_mat" materialId="10">
+      <Texture fileId="22"/>
+      <Normalmap fileId="23"/>
+      <Glossmap fileId="24"/>
+    </Material>
+    <Material name="rubberBlack_mat" materialId="11" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="14"/>
+      <Custommap name="detailNormal" fileId="15"/>
+      <Custommap name="detailDiffuse" fileId="16"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.638 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+      <CustomParameter name="porosity" value="0.5"/>
+    </Material>
+    <Material name="silverScratched_mat" materialId="12" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="5"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="7"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.12 0.647 0 0"/>
+    </Material>
+    <Material name="silverScratched_mat" materialId="13" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="5"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="7"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.696999 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+    </Material>
+    <Material name="silverScratched_mat" materialId="14" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="5"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="7"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.717999 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+    </Material>
+    <Material name="silverScratched_mat" materialId="15" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="5"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="7"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.720999 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+    </Material>
+    <Material name="silverScratched_mat" materialId="16" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="5"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="7"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.731999 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+    </Material>
+    <Material name="silverScratched_mat" materialId="17" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="5"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="7"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.735999 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+    </Material>
+    <Material name="silverScratched_mat" materialId="18" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="5"/>
+      <Custommap name="detailNormal" fileId="6"/>
+      <Custommap name="detailDiffuse" fileId="7"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.786999 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+    </Material>
+    <Material name="zincGalvanized_mat" materialId="19" customShaderId="4">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+      <Custommap name="detailSpecular" fileId="17"/>
+      <Custommap name="detailNormal" fileId="18"/>
+      <Custommap name="detailDiffuse" fileId="19"/>
+      <CustomParameter name="scratches_dirt_snow_wetness" value="0.15 0.720999 0 0"/>
+      <CustomParameter name="dirtColor" value="0.16 0.11 0.06"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="standPipe.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="standPipe" nodeId="29">
+      <TransformGroup name="clearAreas" nodeId="30">
+        <TransformGroup name="clearArea1Start" translation="-0.9 0 0.66" nodeId="31">
+          <TransformGroup name="clearArea1Height" translation="0 0 -1.8" nodeId="32"/>
+          <TransformGroup name="clearArea1Width" translation="1.8 0 0" nodeId="33"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="levelAreas" nodeId="34">
+        <TransformGroup name="levelArea1Start" translation="-0.9 0 0.66" nodeId="35">
+          <TransformGroup name="levelArea1Height" translation="0 0 -1.8" nodeId="36"/>
+          <TransformGroup name="levelArea1Width" translation="1.8 0 0" nodeId="37"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="phCoupler01" translation="0.000715971 -0.0171741 -0.240828" nodeId="38">
+        <TransformGroup name="inNode" translation="-0.000715971 0.621749 0.240828" rotation="-15.452 180 -5.00895e-06" nodeId="39"/>
+        <TransformGroup name="outNode" translation="-0.000715971 0.621749 0.240828" rotation="15.452 -1.88504e-05 6.3435e-06" nodeId="40"/>
+        <TransformGroup name="phCoupler01Arcs" translation="-0.000715971 0.621749 0.240828" rotation="-3.90522e-14 -4.25679e-05 4.98425e-06" nodeId="41">
+          <TransformGroup name="phCoupler01Arc01" translation="-1.5 -1.07931e-07 2.5" rotation="0 3.18737e-19 0" nodeId="42"/>
+          <TransformGroup name="phCoupler01Arc02" translation="1.5 -1.30487e-07 2.5" rotation="0 3.18737e-19 0" nodeId="43"/>
+        </TransformGroup>
+        <Shape name="phCoupler01Body" translation="0 0 -2.98023e-08" rotation="-1.70755e-06 -6.89354e-06 1.48454e-05" shapeId="1" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="44" castsShadows="false" receiveShadows="false" materialIds="12,8,11,19">
+          <TransformGroup name="clampHandle" translation="0 -4.18415e-09 2.98023e-08" rotation="0 3.71794e-13 0" nodeId="45">
+            <Shape name="clampHandle01" translation="0.0150003 0.749376 0.234415" rotation="0 3.71794e-13 0" shapeId="2" kinematic="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="46" castsShadows="false" receiveShadows="false" materialIds="16,5">
+              <Shape name="clampHandle02" translation="-0.0144154 0.0155911 -0.0473197" rotation="0 3.71794e-13 0" shapeId="3" kinematic="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="47" castsShadows="false" receiveShadows="false" materialIds="17,7">
+                <Shape name="clampHandle03" translation="-0.00180537 -0.0360379 0.114318" rotation="0 3.71794e-13 0" shapeId="4" kinematic="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="48" castsShadows="false" receiveShadows="false" materialIds="18"/>
+              </Shape>
+            </Shape>
+          </TransformGroup>
+          <TransformGroup name="valveHandle" translation="0 -4.18415e-09 2.98023e-08" rotation="0 3.71794e-13 0" nodeId="49">
+            <Shape name="valveHandle01" translation="0.0013065 0.906874 0.232711" rotation="0 3.71794e-13 0" shapeId="5" kinematic="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="50" castsShadows="false" receiveShadows="false" materialIds="13,6">
+              <Shape name="valveHandle02" translation="-6.52391e-06 0.0128576 -0.130984" rotation="0 3.71794e-13 0" shapeId="6" kinematic="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="51" castsShadows="false" receiveShadows="false" materialIds="14"/>
+            </Shape>
+          </TransformGroup>
+        </Shape>
+      </TransformGroup>
+      <TransformGroup name="pipeNode01" translation="0.00312054 0.662292 -0.460329" rotation="-3.90522e-14 -4.25679e-05 4.98425e-06" nodeId="52"/>
+      <TransformGroup name="standPipeEndNode" translation="1.97539e-09 1 -3" rotation="0 0 -2.91926e-07" nodeId="74">
+        <Shape name="standPipeEnd" translation="0 0 -1.89985e-09" rotation="-15 180 2.91926e-07" shapeId="7" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="53" castsShadows="false" receiveShadows="false" materialIds="15">
+          <TransformGroup name="pipeNode02" translation="0.000179691 0.00348487 -0.25097" rotation="3.41509e-06 -3.56744e-05 -9.86115e-06" nodeId="54"/>
+        </Shape>
+      </TransformGroup>
+      <TransformGroup name="testAreas" nodeId="55">
+        <TransformGroup name="testArea1Start" translation="-0.8 0 0.56" nodeId="56">
+          <TransformGroup name="testArea1End" translation="1.6 1.2 -1.6" nodeId="57"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="visuals" nodeId="58">
+        <Shape name="standPipeBase" translation="0.000715971 -0.0171741 -0.240828" rotation="9.51572e-06 -90 0" shapeId="8" static="true" collisionFilterGroup="0x1034" collisionFilterMask="0xfffffbff" clipDistance="150" nodeId="59" castsShadows="true" receiveShadows="true" materialIds="10,9"/>
+      </TransformGroup>
+      <TransformGroup name="phHead01" translation="0 0.6046 0" nodeId="60"/>
+      <TransformGroup name="phStore01" nodeId="61">
+        <TransformGroup name="phSurface" nodeId="62"/>
+      </TransformGroup>
+      <TransformGroup name="markers" nodeId="63">
+        <TransformGroup name="hotspotMarker" translation="0 0 -0.24" nodeId="64"/>
+        <TransformGroup name="teleportNode" translation="0 0 2" nodeId="65"/>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

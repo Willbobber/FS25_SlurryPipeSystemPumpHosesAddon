@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <modDesc descVersion="117">
 	<author>Oscar Mods</author>
-	<version>1.0.0.0</version>
+	<version>1.0.0.1</version>
 	<title>
 		<en>Pumps N' Hoses addon for Slurry Pipe System</en>
 		<de>Pumps N' Hoses Addon für Gülle-Rohrsystem</de>
@@ -13,22 +13,34 @@
 	<description>
 		<en><![CDATA[Makes the Pumps N' Hoses pack and Slurry Pipe System work together.
 
-Needs both the Pumps N' Hoses pack and the Slurry Pipe System mod. Neither of them is changed; this addon only links the two while a savegame is running.]]></en>
+Needs both the Pumps N' Hoses pack and the Slurry Pipe System mod. Neither of them is changed; this addon only links the two while a savegame is running.
+
+Also adds two stand pipes for the pack's biogas plants: one to pump slurry into a fermenter and one to pump digestate out of it. They are placed next to a fermenter and connect to its wall.]]></en>
 		<de><![CDATA[Lässt das Pumps N' Hoses Pack und das Gülle-Rohrsystem zusammenarbeiten.
 
-Benötigt sowohl das Pumps N' Hoses Pack als auch den Mod Gülle-Rohrsystem. Keines von beiden wird verändert; dieses Addon verbindet die beiden nur, während ein Spielstand läuft.]]></de>
+Benötigt sowohl das Pumps N' Hoses Pack als auch den Mod Gülle-Rohrsystem. Keines von beiden wird verändert; dieses Addon verbindet die beiden nur, während ein Spielstand läuft.
+
+Enthält außerdem zwei Standrohre für die Biogasanlagen des Packs: eines, um Gülle in einen Fermenter zu pumpen, und eines, um den Gärrest abzupumpen. Sie werden neben einem Fermenter aufgestellt und schließen an dessen Wand an.]]></de>
 		<fr><![CDATA[Fait fonctionner ensemble le pack Pumps N' Hoses et le Système de Tuyau à Lisier.
 
-Nécessite le pack Pumps N' Hoses et le mod Système de Tuyau à Lisier. Aucun des deux n'est modifié ; cet addon se contente de les relier pendant qu'une partie est en cours.]]></fr>
+Nécessite le pack Pumps N' Hoses et le mod Système de Tuyau à Lisier. Aucun des deux n'est modifié ; cet addon se contente de les relier pendant qu'une partie est en cours.
+
+Ajoute aussi deux colonnes pour les unités de biogaz du pack : une pour pomper le lisier dans un fermenteur et une pour en pomper le digestat. Elles se placent près d'un fermenteur et se raccordent à sa paroi.]]></fr>
 		<it><![CDATA[Fa funzionare insieme il pack Pumps N' Hoses e il Sistema Tubi Liquame.
 
-Richiede sia il pack Pumps N' Hoses sia la mod Sistema Tubi Liquame. Nessuno dei due viene modificato; questo addon li collega soltanto mentre una partita è in corso.]]></it>
+Richiede sia il pack Pumps N' Hoses sia la mod Sistema Tubi Liquame. Nessuno dei due viene modificato; questo addon li collega soltanto mentre una partita è in corso.
+
+Aggiunge inoltre due colonnine per gli impianti di biogas del pack: una per pompare il liquame in un fermentatore e una per pomparne fuori il digestato. Si posano accanto a un fermentatore e si collegano alla sua parete.]]></it>
 		<nl><![CDATA[Laat het Pumps N' Hoses-pakket en het Mestleidingsysteem samenwerken.
 
-Vereist zowel het Pumps N' Hoses-pakket als de mod Mestleidingsysteem. Geen van beide wordt gewijzigd; deze addon koppelt de twee alleen terwijl een savegame loopt.]]></nl>
+Vereist zowel het Pumps N' Hoses-pakket als de mod Mestleidingsysteem. Geen van beide wordt gewijzigd; deze addon koppelt de twee alleen terwijl een savegame loopt.
+
+Voegt ook twee standpijpen toe voor de biogasinstallaties van het pakket: één om mest in een vergister te pompen en één om het digestaat eruit te pompen. Ze worden naast een vergister geplaatst en sluiten aan op de wand.]]></nl>
 		<cz><![CDATA[Umožňuje spolupráci balíčku Pumps N' Hoses a Systému potrubí na kejdu.
 
-Vyžaduje balíček Pumps N' Hoses i mód Systém potrubí na kejdu. Žádný z nich se nemění; tento doplněk je pouze propojuje během spuštěné hry.]]></cz>
+Vyžaduje balíček Pumps N' Hoses i mód Systém potrubí na kejdu. Žádný z nich se nemění; tento doplněk je pouze propojuje během spuštěné hry.
+
+Přidává také dva stojany pro bioplynové stanice balíčku: jeden pro čerpání kejdy do fermentoru a jeden pro čerpání digestátu z něj. Staví se vedle fermentoru a připojí se k jeho stěně.]]></cz>
 	</description>
 	<iconFilename>icon_addon.dds</iconFilename>
 	<multiplayer supported="true"/>
@@ -61,6 +73,11 @@ Vyžaduje balíček Pumps N' Hoses i mód Systém potrubí na kejdu. Žádný z 
 		<dependency>FS25_SlurryPipeSystem</dependency>
 	</dependencies>
 
+	<storeItems>
+		<storeItem xmlFilename="placeables/standPipe/standPipeSlurryIn.xml"/>
+		<storeItem xmlFilename="placeables/standPipe/standPipeDigestateOut.xml"/>
+	</storeItems>
+
 	<extraSourceFiles>
 		<sourceFile filename="scripts/PnHLink.lua"/>
 		<sourceFile filename="scripts/PnHLinkSetups.lua"/>
@@ -77,10 +94,10 @@ Vyžaduje balíček Pumps N' Hoses i mód Systém potrubí na kejdu. Žádný z 
 		<sourceFile filename="scripts/PnHLinkSeparator.lua"/>
 		<sourceFile filename="scripts/PnHLinkMixerEvent.lua"/>
 		<sourceFile filename="scripts/PnHLinkMixer.lua"/>
-		<sourceFile filename="scripts/PnHLinkOneCoupling.lua"/>
 		<sourceFile filename="scripts/PnHLinkBlockageEvent.lua"/>
 		<sourceFile filename="scripts/PnHLinkBlockage.lua"/>
 		<sourceFile filename="scripts/PnHLinkBoard.lua"/>
+		<sourceFile filename="scripts/PnHLinkStandPipe.lua"/>
 		<sourceFile filename="scripts/main.lua"/>
 	</extraSourceFiles>
 </modDesc>

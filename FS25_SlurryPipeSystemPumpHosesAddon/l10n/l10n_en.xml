@@ -23,6 +23,8 @@
 		<text name="pnhLink_whyEmpty" text="nothing to pump" />
 		<text name="pnhLink_whyFull" text="no room at the other end" />
 		<text name="pnhLink_whyThick" text="too thick - mix it or add water" />
+		<text name="pnhLink_whyInOnly" text="that coupling only takes liquid in" />
+		<text name="pnhLink_whyOutOnly" text="that coupling only gives liquid out" />
 		<text name="pnhLink_cannotPump" text="Pump cannot start: %s" />
 
 		<!-- Rows under the pump box -->
@@ -65,5 +67,11 @@
 		<text name="pnhLink_boardRiskMedium" text="Medium" />
 		<text name="pnhLink_boardRiskHigh" text="High" />
 		<text name="pnhLink_boardPump" text="Pump" />
+		<!-- Stand pipe -->
+		<text name="pnhLink_standPipeSlurryIn" text="Stand pipe: slurry in" />
+		<text name="pnhLink_standPipeSlurryInFunction" text="Slurry inlet of a biogas plant. Place it next to a fermenter and pipe slurry into its coupling." />
+		<text name="pnhLink_standPipeDigestateOut" text="Stand pipe: digestate out" />
+		<text name="pnhLink_standPipeDigestateOutFunction" text="Digestate outlet of a biogas plant. Place it next to a fermenter and pipe the digestate out of its coupling." />
+		<text name="pnhLink_standPipeNoFermenter" text="No fermenter within reach of the pipe" />
 	</texts>
 </l10n>

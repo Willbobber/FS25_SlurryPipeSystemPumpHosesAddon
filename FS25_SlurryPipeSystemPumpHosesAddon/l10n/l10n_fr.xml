@@ -23,6 +23,8 @@
 		<text name="pnhLink_whyEmpty" text="rien à pomper" />
 		<text name="pnhLink_whyFull" text="plus de place à l'autre bout" />
 		<text name="pnhLink_whyThick" text="trop épais - brassez ou ajoutez de l'eau" />
+		<text name="pnhLink_whyInOnly" text="ce raccord ne fait qu&apos;entrer le liquide" />
+		<text name="pnhLink_whyOutOnly" text="ce raccord ne fait que sortir le liquide" />
 		<text name="pnhLink_cannotPump" text="La pompe ne peut pas démarrer : %s" />
 
 		<!-- Rows under the pump box -->
@@ -65,5 +67,11 @@
 		<text name="pnhLink_boardRiskMedium" text="Moyen" />
 		<text name="pnhLink_boardRiskHigh" text="Élevé" />
 		<text name="pnhLink_boardPump" text="Pompe" />
+		<!-- Stand pipe -->
+		<text name="pnhLink_standPipeSlurryIn" text="Colonne : entrée de lisier" />
+		<text name="pnhLink_standPipeSlurryInFunction" text="Entrée de lisier d&apos;une unité de biogaz. À placer près d&apos;un fermenteur ; le lisier se pompe dans son raccord." />
+		<text name="pnhLink_standPipeDigestateOut" text="Colonne : sortie de digestat" />
+		<text name="pnhLink_standPipeDigestateOutFunction" text="Sortie de digestat d&apos;une unité de biogaz. À placer près d&apos;un fermenteur ; le digestat se pompe depuis son raccord." />
+		<text name="pnhLink_standPipeNoFermenter" text="Aucun fermenteur à portée du tuyau" />
 	</texts>
 </l10n>

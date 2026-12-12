@@ -1,15 +1,15 @@
-[README.md](https://github.com/user-attachments/files/36119890/README.md)
 # Pumps N' Hoses addon for Slurry Pipe System
 
-**FS25 mod · version 1.0.0.0 · by Oscar Mods**
+**FS25 mod · version 1.0.0.1 · by Oscar Mods**
 
 A bridge mod that makes the *Pumps N' Hoses* pack and *Slurry Pipe System* work together. With it,
-the pack's pumps, tankers, tanks, fermenters, separator and applicators take the pipe mod's couplers
-and pipes, and slurry that travels between the two keeps its thickness and crust.
+the pack's pumps, tankers, tanks, separator and applicators take the pipe mod's couplers and pipes,
+its fermenters are fed and emptied through stand pipes, and slurry that travels between the two
+keeps its thickness and crust.
 
-The addon contains no machines, models or textures of its own. It changes nothing in either mod:
-everything it does happens in memory while a savegame is running, and is undone when the savegame
-is closed.
+The only things the addon brings of its own are the two stand pipes. It changes nothing in either
+mod: everything it does happens in memory while a savegame is running, and is undone when the
+savegame is closed.
 
 ## Requirements
 
@@ -17,10 +17,23 @@ is closed.
 |---|---|
 | Farming Simulator 25 | |
 | Pumps N' Hoses pack | the official DLC; must be active in the savegame |
-| Slurry Pipe System (`FS25_SlurryPipeSystem`) | 1.0.2.1 or newer |
+| Slurry Pipe System (`FS25_SlurryPipeSystem`) | 1.0.2.1 or newer; 1.0.2.2 or newer recommended |
 
 If the pack is not active, or the pipe mod is missing something the addon needs, the addon stays idle
 and writes one line to the log saying why.
+
+## Changes in 1.0.0.1
+
+- **New: stand pipes for fermenters** (slurry in, digestate out). They replace the single coupler the
+  fermenters had in 1.0.0.0. A fermenter placed with 1.0.0.0 keeps working; its coupler is gone and a
+  stand pipe takes its place.
+- **Fixed: the pipe mod's own PTO Slurry Pump moved nothing** while the addon was active.
+- **Fixed: PU 100 / PU 300 asked for an umbilical hose** with a pipe on both couplers. With both
+  couplers piped the pump now starts on the coupler to coupler route.
+- **Fixed: slurry could be drawn out of an inlet-only coupler.** The pump now refuses and says why.
+- A stream shows at a store's inlet while a pack pump fills it (needs Slurry Pipe System 1.0.2.2).
+- With Slurry Pipe System 1.0.2.1 a PU pump piped to a store with its valve open can raise a script
+  error in the log; 1.0.2.2 fixes it.
 
 ## Install
 
@@ -67,7 +80,7 @@ through the pack's pumps:
 - a tanker or store that receives slurry through a pack pump inherits its thickness and crust
 - in the umbilical hose, thick slurry shortens the reach and wears the hose faster; booster pumps buy the reach back
 
-### Stallkamp tanks and fermenters
+### Stallkamp tanks
 
 | Building | Couplers | Mixer |
 |---|---|---|
@@ -75,14 +88,36 @@ through the pack's pumps:
 | Flat steel tank, closed, 13 / 19 / 25 m | 1 | no |
 | Corrugated steel tank, open, 17 / 25 / 32 m | 2 | yes |
 | Corrugated steel tank, closed, 17 / 25 / 32 m | 2 | yes |
-| Fermenter 20 / 26 / 30 m | 1 | no |
 
 - Tanks with a mixer have a switch on the outside: walk up to it and turn the mixer on or off. A
   running mixer breaks up the crust over time, exactly as the pipe mod's own fixed mixers do. On open
   tanks the slurry has to be high enough to reach the mixer.
 - Open tanks grow the pipe mod's crust plants when they are left unmixed.
 - Tanks feed by gravity where the pipe mod supports it.
-- Fermenters have a single coupler: slurry is pushed in through it, digestate is drawn out of it.
+
+### Stand pipes for fermenters (new in 1.0.0.1)
+
+A fermenter has no coupler of its own. Slurry goes in and digestate comes out through two small
+buildings from the build menu (production, factories):
+
+| Stand pipe | Pipe colour | What it does |
+|---|---|---|
+| Stand pipe: slurry in | green | slurry pumped into its coupler goes into the fermenter |
+| Stand pipe: digestate out | brown | takes the fermenter's digestate, to be pumped away from its coupler |
+
+- Place the stand on its concrete base within pipe length (about 4 m) of a fermenter wall. A rear
+  piece appears on the wall and a pipe joins the two. Move the stand and the rear piece jumps to the
+  next fixed point round the tank. Out of reach, the spot is refused.
+- The rear piece keeps its height on the tank whatever the ground under the stand does.
+- A stand pipe works with the fermenter it is piped to. What that fermenter cannot take yet waits in
+  the stand pipe and is passed on as room comes free.
+- Works on the pack's Stallkamp fermenters (20, 26, 30 m).
+
+### Other mods built on the pack
+
+- **PlanET PnH Extension** (`FS25_PlanET_BGA_PnH`, by Kastor [D-S-Agrarservice]): the stand pipes
+  work on its eight fermenters (20, 23, 25, 26, 2x20, 31, 32 and 33 m); on the 2x20 m they lock onto
+  either tank. Its bunkers, generators, flares and tower separator carry no pipe couplers.
 
 ### Separator
 
@@ -157,6 +192,9 @@ At map load the addon hands these setups to the pipe mod's manager, which then t
 machines like any machine it supports itself. The node files hold positions and names and nothing
 else; the nodes are hung on the machine's own live nodes, so couplers on a folding arm fold with it.
 
+The stand pipes are the exception: they are buildings of the addon itself (`placeables/standPipe`),
+with their own model and their coupler written in their own file.
+
 Behaviour that a setup alone cannot give is added by small modules, each switched on per item by an
 attribute in `links.xml`.
 
@@ -176,7 +214,7 @@ attribute in `links.xml`.
 | `PnHLinkControls` | linked pump machines keep the pack's own keys and on/off switch |
 | `PnHLinkSeparator` | separator through pipes, screw setting, info rows |
 | `PnHLinkMixer` | tank mixer switch, mixing, sound |
-| `PnHLinkOneCoupling` | one coupler for two liquids (fermenters) |
+| `PnHLinkStandPipe` | stand pipes: rear piece on the fermenter wall, the pipe, passing liquid to and from the fermenter |
 | `PnHLinkBlockage` | outlet and macerator blockages, spreading strips, clearing |
 | `PnHLinkBoard` | blocked outlets in the pipe mod's spreader box |
 | `PnHLink*Event` | network events for routes, mixers, blockages and the screw setting |
@@ -213,6 +251,13 @@ for the running session; every line is tagged `[PnH-Link]`.
 - Water cannot be pumped back out of a machine's water tank through a pipe.
 - The valves on the pack's machines and tanks do not animate when opened or closed.
 - With a mixer running there is a sound but no moving part.
+- Stand pipes work on the pack-style fermenters only, not on the base game biogas plants (the pipe
+  mod has its own couplers for those).
+- A stand pipe valve left open with no pipe on it spills onto the ground.
+- A tanker keeps emptying into a slurry-in stand pipe after the fermenter is full; the rest waits in
+  the stand pipe.
+- Nothing of a stand pipe's rear piece or pipe is saved: it is worked out again from where the
+  stand and the fermenters are.
 - The BS 900 has spreading strips but, like the other applicators, still shows every slurry effect
   when a strip is blocked.
 

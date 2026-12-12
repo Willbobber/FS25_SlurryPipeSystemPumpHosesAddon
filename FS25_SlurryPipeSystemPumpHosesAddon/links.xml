@@ -24,9 +24,6 @@
 		<item match="data/placeables/stallkamp/tankCorrugatedSteel/tankClosed17m.xml" setup="setups/placeables/corrugatedClosed17m/setup.xml" mixer="phMixerSwitch" mixerRate="1.0" mixerSound="phMixerSound"/>
 		<item match="data/placeables/stallkamp/tankCorrugatedSteel/tankClosed25m.xml" setup="setups/placeables/corrugatedClosed25m/setup.xml" mixer="phMixerSwitch" mixerRate="1.0" mixerSound="phMixerSound"/>
 		<item match="data/placeables/stallkamp/tankCorrugatedSteel/tankClosed32m.xml" setup="setups/placeables/corrugatedClosed32m/setup.xml" mixer="phMixerSwitch" mixerRate="1.0" mixerSound="phMixerSound"/>
-		<item match="data/placeables/stallkamp/fermenters/fermenter20m.xml" setup="setups/placeables/fermenter20m/setup.xml" putIn="LIQUIDMANURE" takeOut="DIGESTATE"/>
-		<item match="data/placeables/stallkamp/fermenters/fermenter26m.xml" setup="setups/placeables/fermenter26m/setup.xml" putIn="LIQUIDMANURE" takeOut="DIGESTATE"/>
-		<item match="data/placeables/stallkamp/fermenters/fermenter30m.xml" setup="setups/placeables/fermenter30m/setup.xml" putIn="LIQUIDMANURE" takeOut="DIGESTATE"/>
 	</placeables>
 
 	<applicators>

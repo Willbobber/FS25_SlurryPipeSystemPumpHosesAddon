@@ -23,6 +23,8 @@
 		<text name="pnhLink_whyEmpty" text="niets te pompen" />
 		<text name="pnhLink_whyFull" text="geen ruimte aan de andere kant" />
 		<text name="pnhLink_whyThick" text="te dik - mixen of water toevoegen" />
+		<text name="pnhLink_whyInOnly" text="deze koppeling laat alleen vloeistof binnen" />
+		<text name="pnhLink_whyOutOnly" text="deze koppeling geeft alleen vloeistof af" />
 		<text name="pnhLink_cannotPump" text="Pomp kan niet starten: %s" />
 
 		<!-- Rows under the pump box -->
@@ -65,5 +67,11 @@
 		<text name="pnhLink_boardRiskMedium" text="Gemiddeld" />
 		<text name="pnhLink_boardRiskHigh" text="Hoog" />
 		<text name="pnhLink_boardPump" text="Pomp" />
+		<!-- Stand pipe -->
+		<text name="pnhLink_standPipeSlurryIn" text="Standpijp: mest in" />
+		<text name="pnhLink_standPipeSlurryInFunction" text="Mestinlaat van een biogasinstallatie. Plaats hem naast een vergister en pomp mest in de koppeling." />
+		<text name="pnhLink_standPipeDigestateOut" text="Standpijp: digestaat uit" />
+		<text name="pnhLink_standPipeDigestateOutFunction" text="Digestaatuitlaat van een biogasinstallatie. Plaats hem naast een vergister en pomp het digestaat uit de koppeling." />
+		<text name="pnhLink_standPipeNoFermenter" text="Geen vergister binnen bereik van de leiding" />
 	</texts>
 </l10n>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!-- Stand pipe, digestate out. Base type "silo" on purpose: the Pumps N' Hoses plant joins any silo in its radius whose
+     unloading station takes slurry or digestate. No tanker trigger of any kind: liquid only moves through the coupling. -->
+<placeable type="silo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://validation.gdn.giants-software.com/xml/fs25/placeable.xsd">
+	<storeData>
+		<name>$l10n_pnhLink_standPipeDigestateOut</name>
+		<functions>
+			<function>$l10n_pnhLink_standPipeDigestateOutFunction</function>
+		</functions>
+		<image>icon_addon.dds</image>
+		<price>3500</price>
+		<dailyUpkeep>2</dailyUpkeep>
+		<lifetime>1000</lifetime>
+		<rotation>0</rotation>
+		<brand>NONE</brand>
+		<species>PLACEABLE</species>
+		<category>productionPoints</category>
+		<brush>
+			<type>placeable</type>
+			<category>production</category>
+			<tab>factories</tab>
+		</brush>
+		<canBeSold>true</canBeSold>
+		<showInStore>true</showInStore>
+	</storeData>
+
+	<base>
+		<filename>placeables/standPipe/standPipe.i3d</filename>
+	</base>
+
+	<placement useRandomYRotation="false" useManualYRotation="true">
+		<testAreas>
+			<testArea startNode="testArea1Start" endNode="testArea1End"/>
+		</testAreas>
+		<sounds>
+			<place template="smallImp"/>
+		</sounds>
+	</placement>
+
+	<clearAreas>
+		<clearArea startNode="clearArea1Start" widthNode="clearArea1Width" heightNode="clearArea1Height"/>
+	</clearAreas>
+
+	<leveling requireLeveling="true" maxSmoothDistance="3" maxSlope="75" maxEdgeAngle="30">
+		<levelAreas>
+			<levelArea startNode="levelArea1Start" widthNode="levelArea1Width" heightNode="levelArea1Height" groundType="concrete"/>
+		</levelAreas>
+	</leveling>
+
+	<hotspots>
+		<hotspot type="UNLOADING" linkNode="hotspotMarker" teleportNode="teleportNode"/>
+	</hotspots>
+
+	<silo>
+		<loadingStation supportsExtension="false" storageRadius="0"/>
+		<!-- forcedFillTypes is read by the Pumps N' Hoses pack: the station takes the liquid without any trigger -->
+		<unloadingStation supportsExtension="false" storageRadius="0" forcedFillTypes="DIGESTATE"/>
+		<storages>
+			<storage node="standPipe" fillTypes="DIGESTATE" capacity="500000" isExtension="false"/>
+		</storages>
+	</silo>
+
+	<slurryPipeSystem agitator="false">
+		<slurryStores>
+			<slurryStore id="1" node="phStore01" fillPlaneNode="phSurface" minY="0.2" maxY="1.0" fillType="DIGESTATE" agitator="false" hideWhenEmpty="false"/>
+		</slurryStores>
+		<pipeCouplings>
+			<pipeCoupling id="1" mountNodeName="phCoupler01" fillType="DIGESTATE" flowDirection="FILL" valveType="MANUAL" deployable="false" maxPipeLength="4.0" connector="male" connectorAnimation="1" valveAnimation="2" headHeightNodeName="phHead01"/>
+		</pipeCouplings>
+	</slurryPipeSystem>
+
+	<i3dMappings>
+		<i3dMapping id="standPipe" node="0>"/>
+		<i3dMapping id="clearArea1Start" node="0>0|0"/>
+		<i3dMapping id="clearArea1Height" node="0>0|0|0"/>
+		<i3dMapping id="clearArea1Width" node="0>0|0|1"/>
+		<i3dMapping id="levelArea1Start" node="0>1|0"/>
+		<i3dMapping id="levelArea1Height" node="0>1|0|0"/>
+		<i3dMapping id="levelArea1Width" node="0>1|0|1"/>
+		<i3dMapping id="phCoupler01" node="0>2"/>
+		<i3dMapping id="pipeNode01" node="0>3"/>
+		<i3dMapping id="standPipeEndNode" node="0>4"/>
+		<i3dMapping id="standPipeEnd" node="0>4|0"/>
+		<i3dMapping id="pipeNode02" node="0>4|0|0"/>
+		<i3dMapping id="testArea1Start" node="0>5|0"/>
+		<i3dMapping id="testArea1End" node="0>5|0|0"/>
+		<i3dMapping id="phHead01" node="0>7"/>
+		<i3dMapping id="phStore01" node="0>8"/>
+		<i3dMapping id="phSurface" node="0>8|0"/>
+		<i3dMapping id="hotspotMarker" node="0>9|0"/>
+		<i3dMapping id="teleportNode" node="0>9|1"/>
+	</i3dMappings>
+</placeable>

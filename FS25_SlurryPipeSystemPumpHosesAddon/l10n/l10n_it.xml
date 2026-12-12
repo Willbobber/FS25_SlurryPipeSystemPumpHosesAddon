@@ -23,6 +23,8 @@
 		<text name="pnhLink_whyEmpty" text="niente da pompare" />
 		<text name="pnhLink_whyFull" text="non c'è spazio all'altro capo" />
 		<text name="pnhLink_whyThick" text="troppo denso - mescola o aggiungi acqua" />
+		<text name="pnhLink_whyInOnly" text="questo attacco fa solo entrare il liquido" />
+		<text name="pnhLink_whyOutOnly" text="questo attacco fa solo uscire il liquido" />
 		<text name="pnhLink_cannotPump" text="La pompa non può partire: %s" />
 
 		<!-- Rows under the pump box -->
@@ -65,5 +67,11 @@
 		<text name="pnhLink_boardRiskMedium" text="Medio" />
 		<text name="pnhLink_boardRiskHigh" text="Alto" />
 		<text name="pnhLink_boardPump" text="Pompa" />
+		<!-- Stand pipe -->
+		<text name="pnhLink_standPipeSlurryIn" text="Colonnina: ingresso liquame" />
+		<text name="pnhLink_standPipeSlurryInFunction" text="Ingresso liquame di un impianto di biogas. Va posata accanto a un fermentatore; il liquame si pompa nel suo attacco." />
+		<text name="pnhLink_standPipeDigestateOut" text="Colonnina: uscita digestato" />
+		<text name="pnhLink_standPipeDigestateOutFunction" text="Uscita digestato di un impianto di biogas. Va posata accanto a un fermentatore; il digestato si pompa dal suo attacco." />
+		<text name="pnhLink_standPipeNoFermenter" text="Nessun fermentatore alla portata del tubo" />
 	</texts>
 </l10n>

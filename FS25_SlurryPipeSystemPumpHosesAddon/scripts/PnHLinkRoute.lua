@@ -78,6 +78,20 @@ function PnHLinkRoute.getFar(manager, vehicle, id)
 	return far, nil
 end
 
+---How the coupling at the far end of a pipe may be used, by the pipe mod's own marking: "DISCHARGE" =
+-- liquid goes in there only, "FILL" = liquid comes out there only, anything else = both ways.
+-- Behind a laid pipe chain it is the coupling the chain starts from that counts.
+function PnHLinkRoute.farDirection(manager, vehicle, id)
+	local coupling = getCoupling(manager, vehicle, id)
+	local partner = coupling ~= nil and coupling.connectedPartnerCoupling or nil
+
+	if partner ~= nil and partner.isChainTerminus and partner.chain ~= nil and partner.chain.anchorCoupling ~= nil then
+		partner = partner.chain.anchorCoupling
+	end
+
+	return partner ~= nil and partner.flowDirection or nil
+end
+
 function PnHLinkRoute.farLevel(far, fillType)
 	if far == nil or fillType == nil then
 		return 0
@@ -318,6 +332,20 @@ function PnHLinkRoute.current(manager, vehicle, data)
 		end
 	end
 
+	-- Nothing chosen (or the chosen route is not possible now). The list starts with the routes into the
+	-- umbilical hose; with no umbilical hose on the pump those cannot run and the pack only says "attach
+	-- an umbilical hose". So without a hose the first route this addon runs itself is the one in use.
+	local spec = vehicle.spec_umbilicalPump
+	local hasHose = spec == nil or vehicle.hasUmbilicalHose == nil or vehicle:hasUmbilicalHose(spec.connectorIndex) == true
+	if not hasHose then
+		for index, route in ipairs(routes) do
+			if PnHLinkRoute.isOwn(route) then
+				PnHLink.noteChange("route", tostring(vehicle) .. "default", "%s: no route chosen and no umbilical hose, using %s", PnHLink.nameOf(vehicle), route.key)
+				return route, index, routes
+			end
+		end
+	end
+
 	return routes[1], 1, routes
 end
 
@@ -460,6 +488,10 @@ function PnHLinkRoute.resolve(manager, vehicle, data, route, wanted)
 		if far == nil then
 			return nil, why
 		end
+		-- an inlet-only coupling is never drawn from, as with the pipe mod's own pumps
+		if PnHLinkRoute.farDirection(manager, vehicle, route.from) == "DISCHARGE" then
+			return nil, text("pnhLink_whyInOnly")
+		end
 
 		result.fillType = manager:_resolveSourceFillType(far)
 		result.available = PnHLinkRoute.farLevel(far, result.fillType)
@@ -487,6 +519,10 @@ function PnHLinkRoute.resolve(manager, vehicle, data, route, wanted)
 		local far, why = PnHLinkRoute.getFar(manager, vehicle, route.to)
 		if far == nil then
 			return nil, why
+		end
+		-- an outlet-only coupling is never pumped into
+		if PnHLinkRoute.farDirection(manager, vehicle, route.to) == "FILL" then
+			return nil, text("pnhLink_whyOutOnly")
 		end
 
 		result.free = farFree(manager, vehicle, far, result.fillType, wanted or 1)
@@ -706,6 +742,18 @@ function PnHLinkRoute.attach(vehicle, data)
 		if amount > 0 then
 			ends.take(amount, ends.fillType)
 			ends.give(amount, ends.fillType)
+
+			-- The pipe mod shows a store's inlet stream only for movers it knows. Stamp the store coupling this
+			-- route pours into (behind a laid pipe chain: the coupling the chain starts from); the pipe mod
+			-- shows the stream while the stamp is fresh. A pipe mod without that check just ignores the stamp.
+			local outlet = type(route.to) == "number" and getCoupling(manager, self, route.to) or nil
+			local inlet = outlet ~= nil and outlet.connectedPartnerCoupling or nil
+			if inlet ~= nil and inlet.isChainTerminus and inlet.chain ~= nil and inlet.chain.anchorCoupling ~= nil then
+				inlet = inlet.chain.anchorCoupling
+			end
+			if inlet ~= nil then
+				inlet.inflowMarkTime = g_time or 0
+			end
 		end
 
 		if spec ~= nil and spec.characteristics ~= nil then
@@ -987,7 +1035,7 @@ function PnHLinkRoute.install(managerClass)
 	end
 
 	for _, name in ipairs({"pnhLink_route", "pnhLink_routeNone", "pnhLink_endTank", "pnhLink_endLine", "pnhLink_endCoupling",
-		"pnhLink_whyNoPipe", "pnhLink_whyOwnValve", "pnhLink_whyFarValve", "pnhLink_whyNothing", "pnhLink_whyEmpty", "pnhLink_whyFull", "pnhLink_whyThick", "pnhLink_cannotPump"}) do
+		"pnhLink_whyNoPipe", "pnhLink_whyOwnValve", "pnhLink_whyFarValve", "pnhLink_whyNothing", "pnhLink_whyEmpty", "pnhLink_whyFull", "pnhLink_whyThick", "pnhLink_whyInOnly", "pnhLink_whyOutOnly", "pnhLink_cannotPump"}) do
 		PnHLinkRoute.texts[name] = g_i18n:getText(name)
 	end
 
