@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<vehicle type="phHoseFitting" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../shared/xml/schema/vehicle.xsd">
+	<!-- Hose fitting: a hand-carried, one-ended pipe item of the pipe mod (male end) that also carries the pack's hose
+	     connector. Plug it onto a pipe coupling, then put an umbilical hose on it with the hose wrench. Two fittings joined
+	     by a hose count as one pipe run (scripts/PnHLinkHoseFitting.lua).
+	     i3d: phFitting_col (collision, the body) > phFitting_mesh > couplerConnectionNode (sits on the coupling's in node),
+	     phFitting_hoseEnd, phHoseConnector. The body runs along -Z from couplerConnectionNode. -->
+	<storeData>
+		<name>$l10n_pnhLink_hoseFitting</name>
+		<functions>
+			<function>$l10n_pnhLink_hoseFittingFunction</function>
+		</functions>
+		<image>vehicles/hoseFitting/icon_hoseFitting.dds</image>
+		<price>120</price>
+		<lifetime>600</lifetime>
+		<rotation>0</rotation>
+		<brand>NONE</brand>
+		<allowLeasing>false</allowLeasing>
+		<category>slurryTools</category>
+		<shopTranslationOffset>0 0.17 0</shopTranslationOffset>
+		<shopRotationOffset>0 0 0</shopRotationOffset>
+		<shopIgnoreLastComponentPositions>true</shopIgnoreLastComponentPositions>
+	</storeData>
+
+	<base>
+		<typeDesc>$l10n_pnhLink_hoseFittingType</typeDesc>
+		<filename>vehicles/hoseFitting/hoseFitting.i3d</filename>
+		<size width="0.4" length="0.4" height="0.4"/>
+		<input allowed="false"/>
+		<canBeReset>false</canBeReset>
+		<supportsPickUp>true</supportsPickUp>
+		<components>
+			<component mass="4" solverIterationCount="20"/>
+		</components>
+		<showInVehicleMenu>true</showInVehicleMenu>
+		<mapHotspot type="TOOL"/>
+	</base>
+
+	<washable dirtDuration="90" washDuration="1" workMultiplier="4" fieldMultiplier="2"/>
+	<wearable wearDuration="600" showOnHud="false"/>
+
+	<!-- one <variant>: the pipe mod reads dirtScale / rubberColor from a variant only -->
+	<spsHose tintable="false" startComponent="1" endComponent="1">
+		<variant config="1" hoseKey="PHFIT" meshNode="phFitting_mesh" startNode="couplerConnectionNode" endNode="phFitting_hoseEnd"
+		         startGender="male" endGender="none" endComponent="1" tintable="false" dirtScale="1"/>
+	</spsHose>
+
+	<umbilicalHoseConnector attachNode="phHoseConnector" createGuide="false" attachRange="0.5"/>
+
+	<i3dMappings>
+		<i3dMapping id="phFitting_col"       node="0>"/>
+		<i3dMapping id="phFitting_mesh"      node="0>0"/>
+		<i3dMapping id="couplerConnectionNode" node="0>0|0"/>
+		<i3dMapping id="phFitting_hoseEnd"   node="0>0|1"/>
+		<i3dMapping id="phHoseConnector"     node="0>0|2"/>
+	</i3dMappings>
+</vehicle>

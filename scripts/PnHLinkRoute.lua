@@ -184,6 +184,23 @@ function PnHLinkRoute.quality(manager, vehicle, route)
 	return factor, thickness, manager:getSourceCrust(far) or 0, shown
 end
 
+---How much of its full rate a linked pump moves on its chosen route because of thick slurry
+-- (1 = full rate, also for a pump the bridge does not know)
+function PnHLinkRoute.flowOf(pump)
+	local data = pump ~= nil and PnHLinkPumpSource ~= nil and PnHLinkPumpSource.vehicles[pump] or nil
+	local manager = PnHLink.getManager()
+	if data == nil or manager == nil or not PnHLinkRoute.usable then
+		return 1
+	end
+
+	local route = PnHLinkRoute.current(manager, pump, data)
+	if route == nil then
+		return 1
+	end
+
+	return (PnHLinkRoute.quality(manager, pump, route)) or 1
+end
+
 ---Hands thickness and crust on to a tanker that just received liquid
 local function inherit(manager, target, oldLevel, amount, thickness, crust)
 	if PnHLinkRoute.thick and target ~= nil and amount > 0 and manager:getVehicleState(target) ~= nil then
@@ -624,6 +641,16 @@ function PnHLinkRoute.attach(vehicle, data)
 			oldLevel = to:getFillUnitFillLevel(toFillUnitIndex)
 		end
 
+		-- a hose fitting at the far end of the line hands the litres on to a store or tanker:
+		-- it is told what is coming, so thickness and crust go with them
+		if to ~= nil and to ~= self and to.phSetIncoming ~= nil then
+			local route, manager = anyRoute(self)
+			if route ~= nil then
+				local _, thickness, crust = PnHLinkRoute.quality(manager, self, route)
+				to:phSetIncoming(self, thickness, crust)
+			end
+		end
+
 		local moved = previous.doPump(self, from, to, fromFillUnitIndex, toFillUnitIndex, ...)
 
 		if oldLevel ~= nil and type(moved) == "number" and moved > 0 then
@@ -694,7 +721,10 @@ function PnHLinkRoute.attach(vehicle, data)
 			end
 
 			local hose = self.getUmbilicalHose ~= nil and self:getUmbilicalHose(spec.connectorIndex) or nil
-			local wearBefore = hose ~= nil and hose.getDamageAmount ~= nil and hose:getDamageAmount() or nil
+			-- hose.damage is the pack's own running figure (0..1), the one its pump adds to. getDamageAmount()
+			-- is what is SHOWN: nothing for the first fifth, then stretched - writing that back threw the
+			-- clog away every time it passed one fifth, so a hose never clogged on thick slurry.
+			local wearBefore = hose ~= nil and type(hose.damage) == "number" and hose.damage or nil
 			local keptDistance = values.maxDistance
 
 			values.maxDistance = keptDistance * (1 - PnHLinkRoute.REACH_LOSS * math.min(thickness, 0.8))
@@ -702,7 +732,7 @@ function PnHLinkRoute.attach(vehicle, data)
 			values.maxDistance = keptDistance
 
 			if wearBefore ~= nil and hose.setDamageAmount ~= nil then
-				local wearAfter = hose:getDamageAmount()
+				local wearAfter = type(hose.damage) == "number" and hose.damage or wearBefore
 				if wearAfter > wearBefore then
 					hose:setDamageAmount(wearAfter + (wearAfter - wearBefore) * PnHLinkRoute.WEAR_EXTRA * thickness)
 				end

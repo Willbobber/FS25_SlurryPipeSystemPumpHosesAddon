@@ -73,5 +73,8 @@
 		<text name="pnhLink_standPipeDigestateOut" text="Standrohr: Gärrest-Auslass" />
 		<text name="pnhLink_standPipeDigestateOutFunction" text="Gärrest-Auslass einer Biogasanlage. Neben einem Fermenter aufstellen und den Gärrest über die Kupplung abpumpen." />
 		<text name="pnhLink_standPipeNoFermenter" text="Kein Fermenter in Reichweite des Rohrs" />
+		<text name="pnhLink_hoseFitting" text="Schlauchanschluss" />
+		<text name="pnhLink_hoseFittingFunction" text="Rohranschluss mit Schlauchkupplung. Auf eine Rohrkupplung stecken, dann mit dem Schlauchschlüssel einen Verschlauchungsschlauch anschließen. Zwei Anschlüsse, die ein Schlauch verbindet, arbeiten wie ein langes Rohr." />
+		<text name="pnhLink_hoseFittingType" text="Schlauchanschluss" />
 	</texts>
 </l10n>

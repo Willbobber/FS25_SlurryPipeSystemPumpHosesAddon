@@ -668,6 +668,66 @@ local function buildSections(state)
 	return count
 end
 
+---How much of the pump's full rate reaches this applicator because of thick slurry (1 = all).
+-- 0 (will not move at all) counts as 1 here: nothing spreads then, and the tractor must not be
+-- pinned to a standstill - the pipe mod does the same on its own tankers
+local function thickFlow(state)
+	local pump = getPump(state)
+	if pump == nil or PnHLinkRoute == nil or PnHLinkRoute.flowOf == nil then
+		return 1
+	end
+
+	local flow = PnHLinkRoute.flowOf(pump)
+	if type(flow) ~= "number" or flow <= 0 or flow >= 1 then
+		return 1
+	end
+
+	return flow
+end
+
+---Thick slurry comes down the hose slower, so the applicator works slower by the same share -
+-- the pipe mod's own rule for its tankers - or it would use more than the pump delivers and a
+-- helper would stop with "empty" after every few metres. Whoever drives.
+-- Without a rate controller the game uses a fixed amount per second whatever the speed, so that
+-- amount is cut by the same share and the amount per hectare stays what it was
+local function slowForThickness(vehicle, state)
+	if vehicle.getRawSpeedLimit == nil then
+		return
+	end
+
+	state.keptSpeed = rawget(vehicle, "getRawSpeedLimit")
+	local previousSpeed = vehicle.getRawSpeedLimit
+	vehicle.getRawSpeedLimit = function(self, ...)
+		local limit = previousSpeed(self, ...)
+		local current = PnHLinkBlockage.machines[self]
+		-- only while it spreads: lifted or switched off it uses nothing
+		if current ~= nil and type(limit) == "number" and self.getIsTurnedOn ~= nil and self:getIsTurnedOn() then
+			local flow = thickFlow(current)
+			PnHLink.noteChange("blockage", tostring(self) .. "speed", "%s: thick slurry flow %d %%, working speed limit %.1f of %.1f km/h",
+				PnHLink.nameOf(self), flow * 100 + 0.5, limit * flow, limit)
+			limit = limit * flow
+		end
+
+		return limit
+	end
+
+	if vehicle.getSprayerUsage ~= nil then
+		state.keptThickUsage = rawget(vehicle, "getSprayerUsage")
+		local previousUsage = vehicle.getSprayerUsage
+		vehicle.getSprayerUsage = function(self, ...)
+			local usage = previousUsage(self, ...)
+			local current = PnHLinkBlockage.machines[self]
+			if current ~= nil and self.spec_extendedSprayer == nil and type(usage) == "number" then
+				usage = usage * thickFlow(current)
+			end
+
+			return usage
+		end
+		state.thickUsageSwapped = true
+	end
+	state.speedSwapped = true
+end
+
 local function removeSections(vehicle, state)
 	if state.sections == nil then
 		return
@@ -697,6 +757,14 @@ local function removeSections(vehicle, state)
 end
 
 local function drop(vehicle, state)
+	-- put back in the reverse order of the swaps
+	if state.speedSwapped then
+		vehicle.getRawSpeedLimit = state.keptSpeed
+		if state.thickUsageSwapped then
+			vehicle.getSprayerUsage = state.keptThickUsage
+		end
+		state.speedSwapped, state.thickUsageSwapped = nil, nil
+	end
 	removeSections(vehicle, state)
 	if state.clearer ~= nil and g_currentMission ~= nil and g_currentMission.activatableObjectsSystem ~= nil then
 		g_currentMission.activatableObjectsSystem:removeActivatable(state.clearer)
@@ -732,6 +800,7 @@ function PnHLinkBlockage.scan()
 					local state = {vehicle = vehicle, item = item, list = list, rollTimer = 0, cab = item.maceratorClear == "cab"}
 					PnHLinkBlockage.machines[vehicle] = state
 					local strips = buildSections(state)
+					slowForThickness(vehicle, state)
 					if state.cab and vehicle.requestActionEventUpdate ~= nil then
 						vehicle:requestActionEventUpdate()
 					end
@@ -836,6 +905,18 @@ end
 ---The local player's clearing work in progress
 local function work(dt)
 	for vehicle, state in pairs(PnHLinkBlockage.machines) do
+		-- a helper does not see that nothing comes out any more: with every outlet shut by
+		-- blockages its job ends, the way the pack ends it when the pump stops
+		if g_server ~= nil and AIMessageErrorOutOfFill ~= nil and (fraction(state)) <= 0
+			and vehicle.getIsAIActive ~= nil and vehicle:getIsAIActive()
+			and vehicle.getIsTurnedOn ~= nil and vehicle:getIsTurnedOn() then
+			local root = vehicle.rootVehicle
+			if root ~= nil and root.stopCurrentAIJob ~= nil then
+				PnHLink.note("blockage", "%s: every outlet blocked, helper stopped", PnHLink.nameOf(vehicle))
+				root:stopCurrentAIJob(AIMessageErrorOutOfFill.new())
+			end
+		end
+
 		-- from the tractor: every blocked macerator at once
 		local cabClearing = state.cabClearing
 		if cabClearing ~= nil then

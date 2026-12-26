@@ -73,5 +73,8 @@
 		<text name="pnhLink_standPipeDigestateOut" text="Standpijp: digestaat uit" />
 		<text name="pnhLink_standPipeDigestateOutFunction" text="Digestaatuitlaat van een biogasinstallatie. Plaats hem naast een vergister en pomp het digestaat uit de koppeling." />
 		<text name="pnhLink_standPipeNoFermenter" text="Geen vergister binnen bereik van de leiding" />
+		<text name="pnhLink_hoseFitting" text="Slangkoppelstuk" />
+		<text name="pnhLink_hoseFittingFunction" text="Leidingkoppelstuk met slangaansluiting. Steek het op een leidingkoppeling en sluit er daarna met de slangsleutel een sleepslang op aan. Twee koppelstukken die door een slang verbonden zijn, werken als één lange leiding." />
+		<text name="pnhLink_hoseFittingType" text="Slangkoppelstuk" />
 	</texts>
 </l10n>

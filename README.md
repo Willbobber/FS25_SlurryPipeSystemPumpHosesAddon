@@ -1,6 +1,6 @@
 # Pumps N' Hoses addon for Slurry Pipe System
 
-**FS25 mod · version 1.0.0.1 · by Oscar Mods**
+**FS25 mod · version 1.0.0.2 · by Oscar Mods**
 
 A bridge mod that makes the *Pumps N' Hoses* pack and *Slurry Pipe System* work together. With it,
 the pack's pumps, tankers, tanks, separator and applicators take the pipe mod's couplers and pipes,
@@ -21,6 +21,20 @@ savegame is closed.
 
 If the pack is not active, or the pipe mod is missing something the addon needs, the addon stays idle
 and writes one line to the log saying why.
+
+## Changes in 1.0.0.2
+
+- **New: hose fitting** (shop: slurry tools). A hand-carried fitting that plugs onto any pipe coupling
+  and takes an umbilical hose with the hose wrench. Two fittings joined by a hose count as one pipe
+  run, so a pump can push through an umbilical hose into a store or a tanker. A fitting on a coupling
+  also works as the far end of a pump's own umbilical hose. Slurry is only pushed through the hose,
+  never drawn; the hose swells while it is in use, and thickness and crust arrive with the slurry.
+- **Thick slurry slows a helper's applicator**: the working speed drops with the flow, as on the pipe
+  mod's own tankers, and only while spreading. A helper no longer stops "empty" on thick slurry.
+- **A helper's job ends when every outlet is blocked** (the message still reads "empty").
+- **Fixed: an umbilical hose never clogged on thick slurry.**
+- **Fixed: the built-in compressor of the PW 121 and G 400 would not start** with the addon active.
+- **Fixed: a valve saved open on a coupling that only carries a fitting stayed shut after a reload.**
 
 ## Changes in 1.0.0.1
 

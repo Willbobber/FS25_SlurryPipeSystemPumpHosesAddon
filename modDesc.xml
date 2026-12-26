@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <modDesc descVersion="117">
 	<author>Oscar Mods</author>
-	<version>1.0.0.1</version>
+	<version>1.0.0.2</version>
 	<title>
 		<en>Pumps N' Hoses addon for Slurry Pipe System</en>
 		<de>Pumps N' Hoses Addon für Gülle-Rohrsystem</de>
@@ -73,9 +73,22 @@ Přidává také dva stojany pro bioplynové stanice balíčku: jeden pro čerp�
 		<dependency>FS25_SlurryPipeSystem</dependency>
 	</dependencies>
 
+	<specializations>
+		<specialization name="phHoseFittingShape" className="PnHLinkHoseFittingShape" filename="scripts/PnHLinkHoseFittingShape.lua"/>
+	</specializations>
+
+	<vehicleTypes>
+		<!-- the pipe mod's carried pipe item plus the pack's hose connector -->
+		<type name="phHoseFitting" parent="FS25_SlurryPipeSystem.spsHose" className="Vehicle" filename="$dataS/scripts/vehicles/Vehicle.lua">
+			<specialization name="pdlc_pumpsAndHosesPack.umbilicalHoseConnector"/>
+			<specialization name="phHoseFittingShape"/>
+		</type>
+	</vehicleTypes>
+
 	<storeItems>
 		<storeItem xmlFilename="placeables/standPipe/standPipeSlurryIn.xml"/>
 		<storeItem xmlFilename="placeables/standPipe/standPipeDigestateOut.xml"/>
+		<storeItem xmlFilename="vehicles/hoseFitting/hoseFitting.xml"/>
 	</storeItems>
 
 	<extraSourceFiles>
@@ -98,6 +111,7 @@ Přidává také dva stojany pro bioplynové stanice balíčku: jeden pro čerp�
 		<sourceFile filename="scripts/PnHLinkBlockage.lua"/>
 		<sourceFile filename="scripts/PnHLinkBoard.lua"/>
 		<sourceFile filename="scripts/PnHLinkStandPipe.lua"/>
+		<sourceFile filename="scripts/PnHLinkHoseFitting.lua"/>
 		<sourceFile filename="scripts/main.lua"/>
 	</extraSourceFiles>
 </modDesc>

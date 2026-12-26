@@ -73,5 +73,8 @@
 		<text name="pnhLink_standPipeDigestateOut" text="Colonne : sortie de digestat" />
 		<text name="pnhLink_standPipeDigestateOutFunction" text="Sortie de digestat d&apos;une unité de biogaz. À placer près d&apos;un fermenteur ; le digestat se pompe depuis son raccord." />
 		<text name="pnhLink_standPipeNoFermenter" text="Aucun fermenteur à portée du tuyau" />
+		<text name="pnhLink_hoseFitting" text="Raccord de tuyau souple" />
+		<text name="pnhLink_hoseFittingFunction" text="Raccord de tuyau avec connecteur pour tuyau souple. Branchez-le sur un raccord de tuyau, puis raccordez-y un tuyau ombilical avec la clé à tuyau. Deux raccords reliés par un tuyau souple fonctionnent comme un seul long tuyau." />
+		<text name="pnhLink_hoseFittingType" text="Raccord de tuyau souple" />
 	</texts>
 </l10n>

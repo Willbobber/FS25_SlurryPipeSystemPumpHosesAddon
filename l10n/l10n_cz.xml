@@ -73,5 +73,8 @@
 		<text name="pnhLink_standPipeDigestateOut" text="Stojan: výstup digestátu" />
 		<text name="pnhLink_standPipeDigestateOutFunction" text="Výstup digestátu bioplynové stanice. Postavte jej vedle fermentoru a digestát čerpejte z jeho spojky." />
 		<text name="pnhLink_standPipeNoFermenter" text="Žádný fermentor v dosahu potrubí" />
+		<text name="pnhLink_hoseFitting" text="Hadicová koncovka" />
+		<text name="pnhLink_hoseFittingFunction" text="Potrubní koncovka s přípojkou pro hadici. Nasaďte ji na potrubní spojku a potom k ní klíčem na hadice připojte vlečnou hadici. Dvě koncovky spojené hadicí fungují jako jedno dlouhé potrubí." />
+		<text name="pnhLink_hoseFittingType" text="Hadicová koncovka" />
 	</texts>
 </l10n>

@@ -73,5 +73,8 @@
 		<text name="pnhLink_standPipeDigestateOut" text="Colonnina: uscita digestato" />
 		<text name="pnhLink_standPipeDigestateOutFunction" text="Uscita digestato di un impianto di biogas. Va posata accanto a un fermentatore; il digestato si pompa dal suo attacco." />
 		<text name="pnhLink_standPipeNoFermenter" text="Nessun fermentatore alla portata del tubo" />
+		<text name="pnhLink_hoseFitting" text="Raccordo per manichetta" />
+		<text name="pnhLink_hoseFittingFunction" text="Raccordo per tubi con attacco per manichetta. Innestalo su un attacco per tubi, poi collega una manichetta ombelicale con la chiave per manichette. Due raccordi uniti da una manichetta funzionano come un unico tubo lungo." />
+		<text name="pnhLink_hoseFittingType" text="Raccordo per manichetta" />
 	</texts>
 </l10n>

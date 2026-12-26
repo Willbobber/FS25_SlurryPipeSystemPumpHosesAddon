@@ -6,6 +6,7 @@ PnHLinkMain = {}
 
 function PnHLinkMain:loadMap()
 	PnHLink.active = false
+	PnHLinkHoseFitting.setShop(false)    -- only offered while the addon is active
 
 	if not PnHLink.isLoaded(PnHLink.PACK_MOD) then
 		PnHLink.log("Pumps N' Hoses pack is not active in this savegame, addon idle")
@@ -49,6 +50,8 @@ function PnHLinkMain:loadMap()
 	PnHLinkBlockage.install(managerClass)
 	PnHLinkBoard.install()
 	PnHLinkStandPipe.install()
+	PnHLinkHoseFitting.install(managerClass)
+	PnHLinkHoseFitting.setShop(true)
 
 	if addConsoleCommand ~= nil and not PnHLinkMain.hasConsole then
 		addConsoleCommand("pnhLinkNotes", "Switches the test notes of the Pumps N' Hoses addon on or off", "consoleNotes", PnHLink)
@@ -67,6 +70,7 @@ function PnHLinkMain:update(dt)
 		PnHLinkMixer.update(dt)
 		PnHLinkBlockage.update(dt)
 		PnHLinkStandPipe.update(dt)
+		PnHLinkHoseFitting.update(dt)
 	end
 end
 
@@ -85,6 +89,7 @@ function PnHLinkMain:deleteMap()
 	PnHLinkMixer.reset()
 	PnHLinkBlockage.reset()
 	PnHLinkStandPipe.reset()
+	PnHLinkHoseFitting.reset()
 	PnHLink.unwrapAll()
 	PnHLink.active = false
 end
